@@ -111,13 +111,14 @@
     });
 
     // Sorting: one button per side. Clicking the active one flips best/worst.
-    // "Best" means highest Team QB rating, but lowest Anti-QB rating (a stingier defense).
+    // "Best" means the highest rating on either side: the best Team QB, or the best Anti-QB
+    // (the QBs facing that defense did best, so the defense is the worst).
     const state = { side: "team_qb", bestFirst: true };
     const rating = (t, side) => t[side].totals.rating ?? 0;
     const btns = document.querySelectorAll(".sort-btn");
     const label = { team_qb: "Team QB", anti_qb: "Anti-QB" };
     function draw() {
-      const sign = state.side === "team_qb" ? -1 : 1;     // team QB: high first; anti-QB: low first
+      const sign = -1;                                     // best first = highest rating first
       const dir = state.bestFirst ? 1 : -1;
       cards.slice()
         .sort((a, b) => dir * sign * (rating(a.t, state.side) - rating(b.t, state.side)) || a.t.name.localeCompare(b.t.name))
