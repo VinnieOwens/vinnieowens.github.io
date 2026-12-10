@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NFL Team QB and Anti-QB Report</title>
+  <meta name="description" content="Every NFL team's combined quarterback stats, and the combined stats of every quarterback who played against them.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="page-head">
+    <a class="back" href="/">&larr; Vinnie Owens</a>
+    <h1><span id="season"></span> NFL Team QB and Anti-QB Report</h1>
+    <p class="sub" id="meta">Loading…</p>
+    <button type="button" id="pct-toggle" class="head-btn" aria-pressed="false">Show comp%</button>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p><strong>Team QB:</strong> Every pass thrown and every QB rush for a team, whoever made it, added together.</p>
+      <p><strong>Anti-QB:</strong> Every pass and QB rush made against a team's defense, added together. A higher Anti-QB rating means a worse defense.</p>
+    </section>
+
+    <div class="sort-row">
+      <button type="button" class="sort-btn" data-side="team_qb"></button>
+      <button type="button" class="sort-btn" data-side="anti_qb"></button>
+    </div>
+
+    <div id="teams"></div>
+
+    <section class="notes">
+      <h2>How it's counted</h2>
+      <ul>
+        <li>A "QB" is any player listed at quarterback on a team's roster who threw a pass or ran the ball (kneel-downs included), plus any other player on that team who threw a pass.</li>
+        <li>Rushing counts only for players listed at quarterback, and includes kneel-downs, matching official stats.</li>
+        <li>Players traded or released mid-season count toward whichever team they played for, week by week.</li>
+        <li>Passer rating uses the NFL formula on the added-up totals, not an average of individual ratings.</li>
+        <li>Data: <a href="https://github.com/nflverse/nflverse-data">nflverse</a> weekly player stats, regular season only.</li>
+      </ul>
+    </section>
+  </main>
+
+  <template id="team-tpl">
+    <article class="team">
+      <details class="side" data-side="team_qb">
+        <summary>
+          <span class="tab"></span>
+          <span class="bar"><span class="bar-stats"></span><span class="chev" aria-hidden="true"></span></span>
+        </summary>
+        <div class="drop"></div>
+      </details>
+      <details class="side" data-side="anti_qb">
+        <summary>
+          <span class="tab">Anti-QB</span>
+          <span class="bar"><span class="bar-stats"></span><span class="chev" aria-hidden="true"></span></span>
+        </summary>
+        <div class="drop"></div>
+      </details>
+    </article>
+  </template>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

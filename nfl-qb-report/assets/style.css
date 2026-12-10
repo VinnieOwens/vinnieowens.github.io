@@ -1,0 +1,144 @@
+:root {
+  --page: #c9c9cc;      /* page background: team colors are blended against this */
+  --ink: #1b1b1d;
+  --head: #4a4a4e;
+  --bar-alpha: 0.78;    /* main bar transparency */
+  --drop-alpha: 0.45;   /* dropdown transparency */
+  --radius: 6px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); }
+
+.page-head { position: relative; background: var(--head); color: #fff; padding: 28px 20px 22px; text-align: center; }
+.back {
+  position: absolute; left: 14px; top: 10px;
+  font-size: 0.8rem; color: rgba(255,255,255,.75); text-decoration: none;
+}
+.back:hover { color: #fff; text-decoration: underline; }
+@media (max-width: 700px) { .page-head { padding-top: 36px; } }
+.head-btn {
+  position: absolute; right: 14px; bottom: 10px;
+  font: inherit; font-size: 0.78rem; padding: 4px 10px;
+  border-radius: var(--radius); border: 1px solid rgba(255,255,255,.45);
+  background: rgba(255,255,255,.08); color: #fff; cursor: pointer;
+}
+.head-btn:hover { background: rgba(255,255,255,.18); }
+.head-btn[aria-pressed="true"] { background: #fff; color: var(--head); border-color: #fff; }
+.head-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (max-width: 700px) { .page-head { padding-bottom: 48px; } }
+.page-head h1 { margin: 0; font-size: clamp(1.4rem, 3.6vw, 2.4rem); font-weight: 600; }
+.page-head .sub { margin: 8px 0 0; opacity: 0.85; font-size: 0.95rem; }
+
+main { max-width: 1240px; margin: 0 auto; padding: 18px 16px 48px; }
+.intro p { margin: 0 0 6px; line-height: 1.5; max-width: 900px; }
+.intro { margin-bottom: 18px; }
+
+/* Two columns shared by the sort buttons and every team row */
+.sort-row, .team { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.sort-row { margin-bottom: 10px; }
+.sort-row .sort-btn:last-child { margin-left: 2px; }
+.sort-btn {
+  justify-self: start;
+  font: inherit; font-size: 0.88rem; padding: 6px 12px; min-height: 36px;
+  border-radius: var(--radius); border: 1px solid #8a8a8e;
+  background: #f4f4f5; color: var(--ink); cursor: pointer;
+}
+.sort-btn[aria-pressed="true"] { background: var(--head); border-color: var(--head); color: #fff; }
+.sort-btn:focus-visible, summary:focus-visible { outline: 2px solid #1d4ed8; outline-offset: 2px; }
+
+.team { margin-bottom: 14px; align-items: start; }
+.side { min-width: 0; }
+summary { list-style: none; display: block; cursor: pointer; user-select: none; }
+summary::-webkit-details-marker { display: none; }
+
+.tab {
+  display: inline-block;
+  padding: 4px 12px 3px;
+  border-radius: var(--radius) var(--radius) 0 0;
+  background: var(--bar-bg); color: var(--bar-ink);
+  font-weight: 700; font-size: 0.85rem; white-space: nowrap;
+}
+.side[data-side="anti_qb"] .tab { margin-left: 2px; }
+
+.bar {
+  display: flex; align-items: center; gap: 12px;
+  padding: 8px 12px;
+  background: var(--bar-bg); color: var(--bar-ink);
+}
+/* The two bars read as one joined strip */
+.side[data-side="team_qb"] .bar { border-radius: 0 0 0 var(--radius); }
+.side[data-side="anti_qb"] .bar { border-radius: 0 var(--radius) var(--radius) 0; border-left: 2px solid var(--seam); }
+.side[data-side="anti_qb"] .bar { margin-left: 0; }
+.side[data-side="anti_qb"][open] .bar { border-bottom-right-radius: 0; }
+.side[data-side="team_qb"][open] .bar { border-bottom-left-radius: 0; }
+
+.bar-stats { flex: 1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 14px; min-width: 0; }
+.stat { display: flex; flex-direction: column; }
+.stat .k { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.03em; opacity: 0.8; white-space: nowrap; }
+.stat .v { font-size: 1rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.chev { flex: none; width: 10px; height: 10px; border-right: 2.5px solid currentColor; border-bottom: 2.5px solid currentColor;
+        transform: rotate(45deg); margin: 0 2px 4px; transition: transform 0.15s; }
+.side[open] .chev { transform: rotate(-135deg); margin-bottom: -4px; }
+
+.drop {
+  background: var(--drop-bg); color: var(--drop-ink);
+  padding: 6px 8px 10px;
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+.side[data-side="anti_qb"] .drop { border-left: 2px solid var(--seam); }
+.drop table { width: 100%; border-collapse: collapse; font-size: 0.84rem; font-variant-numeric: tabular-nums; }
+.drop th, .drop td { padding: 5px 5px; text-align: right; white-space: nowrap; }
+.drop th { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.02em; opacity: 0.8; font-weight: 600; white-space: normal; vertical-align: bottom; }
+.drop .l { text-align: left; }
+.drop td.name { white-space: normal; }
+.drop tbody tr + tr td { border-top: 1px solid var(--drop-line); }
+.drop tr.wk-start td { border-top: 1px solid var(--drop-line-strong); }
+.drop .pos { opacity: 0.7; font-size: 0.72rem; margin-left: 3px; }
+.drop .dim { opacity: 0.5; }
+.pct { opacity: 0.8; font-size: 0.9em; }
+.drop td.ca { white-space: nowrap; }
+.drop td.ca .pct { display: inline-block; white-space: nowrap; }
+
+/* Mid widths: each half is narrower, so tighten the tables */
+@media (max-width: 1100px) {
+  .drop table { font-size: 0.76rem; }
+  .drop th, .drop td { padding: 4px 3px; }
+}
+
+/* Phones: stack Team QB over Anti-QB, still joined */
+@media (max-width: 960px) {
+  .sort-row, .team { grid-template-columns: minmax(0, 1fr); }
+  .sort-row { gap: 6px; }
+  .sort-row .sort-btn:last-child { margin-left: 0; }
+  .team { margin-bottom: 18px; }
+  .side[data-side="anti_qb"] .tab { margin-left: 0; }
+  .side[data-side="team_qb"] .bar, .side[data-side="team_qb"][open] .bar { border-radius: 0 var(--radius) 0 0; }
+  .side[data-side="anti_qb"] .bar { border-left: 0; border-radius: 0 var(--radius) var(--radius) var(--radius); }
+  .side[data-side="anti_qb"] .drop { border-left: 0; }
+  .side[data-side="anti_qb"][open] .bar { border-radius: 0 var(--radius) 0 0; }
+  .side[data-side="team_qb"] .drop { border-radius: 0; }
+  .stat .v { font-size: 0.95rem; }
+  .drop { padding: 4px 4px 8px; }
+  .drop table { font-size: 0.7rem; }
+  .drop th { font-size: 0.58rem; }
+  .drop th, .drop td { padding: 4px 2px; }
+}
+
+@media (max-width: 400px) {
+  main { padding-left: 10px; padding-right: 10px; }
+  .drop { padding: 4px 2px 8px; }
+  .drop table { font-size: 0.64rem; }
+  .drop th, .drop td { padding: 4px 1.5px; }
+  .drop .pos { font-size: 0.58rem; }
+}
+
+/* Smallest phones: percentage goes under the fraction on every row */
+@media (max-width: 374px) {
+  .drop td.ca .pct { display: block; }
+}
+
+.notes { margin-top: 36px; font-size: 0.92rem; line-height: 1.5; }
+.notes h2 { font-size: 1.05rem; }
+.notes a { color: inherit; }
