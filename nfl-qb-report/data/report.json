@@ -1,18 +1,18 @@
 {
  "season": 2026,
- "through_week": 13,
+ "through_week": 14,
  "includes_playoffs": false,
- "generated_utc": "2026-12-09 23:28 UTC",
+ "generated_utc": "2026-12-12 07:06 UTC",
  "league": {
-  "cmp": 8003,
-  "att": 12565,
-  "pass_yds": 90280,
+  "cmp": 8043,
+  "att": 12636,
+  "pass_yds": 90709,
   "pass_td": 574,
-  "int": 289,
-  "rush_att": 1472,
-  "rush_yds": 6074,
+  "int": 293,
+  "rush_att": 1477,
+  "rush_yds": 6076,
   "rush_td": 71,
-  "rating": 90.7
+  "rating": 90.5
  },
  "teams": [
   {
@@ -6083,17 +6083,31 @@
    "color": "#4F2683",
    "team_qb": {
     "totals": {
-     "cmp": 234,
-     "att": 370,
-     "pass_yds": 2476,
+     "cmp": 258,
+     "att": 408,
+     "pass_yds": 2742,
      "pass_td": 13,
-     "int": 9,
-     "rush_att": 53,
-     "rush_yds": 185,
+     "int": 11,
+     "rush_att": 55,
+     "rush_yds": 184,
      "rush_td": 0,
-     "rating": 84.2
+     "rating": 82.2
     },
     "players": [
+     {
+      "name": "Kirk Cousins",
+      "pos": "QB",
+      "games": 5,
+      "cmp": 118,
+      "att": 178,
+      "pass_yds": 1276,
+      "pass_td": 5,
+      "int": 6,
+      "rush_att": 17,
+      "rush_yds": 12,
+      "rush_td": 0,
+      "rating": 82.5
+     },
      {
       "name": "Kyler Murray",
       "pos": "QB",
@@ -6107,20 +6121,6 @@
       "rush_yds": 167,
       "rush_td": 0,
       "rating": 86.6
-     },
-     {
-      "name": "Kirk Cousins",
-      "pos": "QB",
-      "games": 4,
-      "cmp": 94,
-      "att": 140,
-      "pass_yds": 1010,
-      "pass_td": 5,
-      "int": 4,
-      "rush_att": 15,
-      "rush_yds": 13,
-      "rush_td": 0,
-      "rating": 88.1
      },
      {
       "name": "Carson Wentz",
@@ -6154,15 +6154,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 212,
-     "att": 349,
-     "pass_yds": 2408,
+     "cmp": 228,
+     "att": 382,
+     "pass_yds": 2571,
      "pass_td": 11,
-     "int": 13,
-     "rush_att": 37,
-     "rush_yds": 110,
+     "int": 15,
+     "rush_att": 40,
+     "rush_yds": 113,
      "rush_td": 1,
-     "rating": 76.4
+     "rating": 73.1
     },
     "games": [
      {
@@ -6419,6 +6419,21 @@
       "rush_yds": 0,
       "rush_td": 0,
       "rating": 98.0
+     },
+     {
+      "week": 14,
+      "offense": "NE",
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "cmp": 16,
+      "att": 33,
+      "pass_yds": 163,
+      "pass_td": 0,
+      "int": 2,
+      "rush_att": 3,
+      "rush_yds": 3,
+      "rush_td": 0,
+      "rating": 37.8
      }
     ]
    }
@@ -6430,15 +6445,15 @@
    "color": "#002244",
    "team_qb": {
     "totals": {
-     "cmp": 234,
-     "att": 356,
-     "pass_yds": 2931,
+     "cmp": 250,
+     "att": 389,
+     "pass_yds": 3094,
      "pass_td": 23,
-     "int": 13,
-     "rush_att": 64,
-     "rush_yds": 291,
+     "int": 15,
+     "rush_att": 67,
+     "rush_yds": 294,
      "rush_td": 3,
-     "rating": 97.5
+     "rating": 92.4
     },
     "players": [
      {
@@ -6458,16 +6473,16 @@
      {
       "name": "Tommy DeVito",
       "pos": "QB",
-      "games": 5,
-      "cmp": 52,
-      "att": 79,
-      "pass_yds": 585,
+      "games": 6,
+      "cmp": 68,
+      "att": 112,
+      "pass_yds": 748,
       "pass_td": 5,
-      "int": 2,
-      "rush_att": 13,
-      "rush_yds": 64,
+      "int": 4,
+      "rush_att": 16,
+      "rush_yds": 67,
       "rush_td": 0,
-      "rating": 98.3
+      "rating": 80.5
      },
      {
       "name": "Efton Chism III",
@@ -6501,15 +6516,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 247,
-     "att": 383,
-     "pass_yds": 2963,
+     "cmp": 271,
+     "att": 421,
+     "pass_yds": 3229,
      "pass_td": 19,
-     "int": 9,
-     "rush_att": 40,
-     "rush_yds": 181,
+     "int": 11,
+     "rush_att": 42,
+     "rush_yds": 180,
      "rush_td": 2,
-     "rating": 94.8
+     "rating": 91.8
     },
     "games": [
      {
@@ -6751,6 +6766,21 @@
       "rush_yds": 70,
       "rush_td": 0,
       "rating": 87.7
+     },
+     {
+      "week": 14,
+      "offense": "MIN",
+      "name": "Kirk Cousins",
+      "pos": "QB",
+      "cmp": 24,
+      "att": 38,
+      "pass_yds": 266,
+      "pass_td": 0,
+      "int": 2,
+      "rush_att": 2,
+      "rush_yds": -1,
+      "rush_td": 0,
+      "rating": 62.0
      }
     ]
    }
