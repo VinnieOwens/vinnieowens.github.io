@@ -35,6 +35,17 @@ main { max-width: 1240px; margin: 0 auto; padding: 18px 16px 48px; }
 .intro p { margin: 0 0 6px; line-height: 1.5; max-width: 900px; }
 .intro { margin-bottom: 18px; }
 
+/* Season tabs: hidden until a second season exists */
+.season-tabs { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 14px; border-bottom: 2px solid var(--head); }
+.season-tabs[hidden] { display: none; }
+.season-tab {
+  padding: 6px 16px; border-radius: var(--radius) var(--radius) 0 0;
+  background: #e4e4e6; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.92rem;
+}
+.season-tab:hover { background: #f4f4f5; }
+.season-tab[aria-current="page"] { background: var(--head); color: #fff; }
+.season-tab:focus-visible { outline: 2px solid #1d4ed8; outline-offset: 2px; }
+
 /* Two columns shared by the sort buttons and every team row */
 .sort-row, .team { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 .sort-row { margin-bottom: 10px; }

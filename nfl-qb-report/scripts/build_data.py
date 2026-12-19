@@ -1,5 +1,5 @@
 """
-Rebuild data/report.json from nflverse's public weekly player stats.
+Rebuild data/<season>.json from nflverse's public weekly player stats.
 
 Usage (from the repo root):
     pip install pandas pyarrow
@@ -62,7 +62,11 @@ def main():
     args = ap.parse_args()
 
     print(f"Downloading {args.season} weekly stats from nflverse...")
-    s = pd.read_parquet(URL.format(season=args.season))
+    try:
+        s = pd.read_parquet(URL.format(season=args.season))
+    except Exception as e:  # nflverse posts a season's file around Week 1
+        print(f"No {args.season} stats published yet ({e}). Nothing to update.")
+        return
     types = ["REG", "POST"] if args.include_playoffs else ["REG"]
     s = s[s.season_type.isin(types)]
 
@@ -77,7 +81,9 @@ def main():
         last_done = int(wk)
     s = s[s.week <= last_done]
     if s.empty:
-        sys.exit("No finished weeks for that season yet.")
+        # e.g. September before Week 1 is over: leave every file as it is.
+        print(f"No finished weeks in {args.season} yet. Nothing to update.")
+        return
 
     passers = set(s.loc[s.attempts > 0, "player_id"])
     is_qb = s.position.eq("QB")
@@ -134,7 +140,7 @@ def main():
         "league": totals(rows),
         "teams": out_teams,
     }
-    path = ROOT / "data" / "report.json"
+    path = ROOT / "data" / f"{args.season}.json"
     # Keep the old "updated" time when no stats changed, so the file only changes with new games.
     if path.exists():
         old = json.loads(path.read_text())
@@ -142,6 +148,13 @@ def main():
            {k: v for k, v in report.items() if k != "generated_utc"}:
             report["generated_utc"] = old.get("generated_utc", report["generated_utc"])
     path.write_text(json.dumps(report, indent=1))
+
+    # data/seasons.json lists every season file; the page shows a tab for each.
+    index_path = ROOT / "data" / "seasons.json"
+    index = json.loads(index_path.read_text()) if index_path.exists() else {"seasons": []}
+    if args.season not in index["seasons"]:
+        index["seasons"] = sorted(index["seasons"] + [args.season], reverse=True)
+        index_path.write_text(json.dumps(index, indent=1) + "\n")
 
     # Sanity check: team QB and anti-QB must each add up to the league total.
     lg = report["league"]

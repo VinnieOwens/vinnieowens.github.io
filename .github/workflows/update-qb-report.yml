@@ -2,9 +2,10 @@ name: Update NFL QB report data
 
 on:
   schedule:
-    # Once a week, Tuesdays at 14:17 UTC (7:17 a.m. Mountain), after Monday night's game.
+    # Once a week, Tuesdays at 14:17 UTC (7:17 a.m. Mountain), after Monday night's game,
+    # and only September through January: it never runs in the offseason.
     # The script only counts weeks where every game is final, so a late or early run is harmless.
-    - cron: "17 14 * * 2"
+    - cron: "17 14 * 1,9-12 2"
   workflow_dispatch: {}   # adds a "Run workflow" button on the Actions tab
 
 permissions:
@@ -22,12 +23,12 @@ jobs:
       - run: python nfl-qb-report/scripts/build_data.py
       - name: Commit if the data changed
         run: |
-          if git diff --quiet -- nfl-qb-report/data/report.json; then
+          if [ -z "$(git status --porcelain -- nfl-qb-report/data)" ]; then
             echo "No new games."
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-            git add nfl-qb-report/data/report.json
+            git add nfl-qb-report/data
             git commit -m "Update NFL QB report data"
             git push
           fi

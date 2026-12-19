@@ -1,4 +1,4 @@
-// Team QB / Anti-QB report. Reads data/report.json (rebuilt weekly by scripts/build_data.py).
+// Team QB / Anti-QB report. Reads data/seasons.json and data/<year>.json (rebuilt weekly by scripts/build_data.py).
 (function () {
   const css = getComputedStyle(document.documentElement);
   const PAGE = hexToRgb(css.getPropertyValue("--page").trim() || "#c9c9cc");
@@ -70,12 +70,14 @@
 
   function render(data) {
     document.getElementById("season").textContent = data.season;
-    document.getElementById("meta").textContent = `Regular season, updated through Week ${data.through_week}`;
+    document.getElementById("meta").textContent = data.through_week >= 18
+      ? "Final regular season stats"
+      : `Regular season, updated through Week ${data.through_week}`;
 
     const byAbbr = Object.fromEntries(data.teams.map(t => [t.abbr, t]));
     const tpl = document.getElementById("team-tpl");
-    const wrap = document.getElementById("teams");
-    const cards = data.teams.map(t => {
+    wrap.innerHTML = "";
+    cards = data.teams.map(t => {
       const node = tpl.content.firstElementChild.cloneNode(true);
       const rgb = hexToRgb(t.color);
       const barSeen = blend(rgb, BAR_A), dropSeen = blend(rgb, DROP_A);
@@ -110,56 +112,83 @@
       return { t, node, fill };
     });
 
-    // Sorting: one button per side. Clicking the active one flips best/worst.
-    // "Best" means the highest rating on either side: the best Team QB, or the best Anti-QB
-    // (the QBs facing that defense did best, so the defense is the worst).
-    const state = { side: "team_qb", bestFirst: true };
-    const rating = (t, side) => t[side].totals.rating ?? 0;
-    const btns = document.querySelectorAll(".sort-btn");
-    const label = { team_qb: "Team QB", anti_qb: "Anti-QB" };
-    function draw() {
-      const sign = -1;                                     // best first = highest rating first
-      const dir = state.bestFirst ? 1 : -1;
-      cards.slice()
-        .sort((a, b) => dir * sign * (rating(a.t, state.side) - rating(b.t, state.side)) || a.t.name.localeCompare(b.t.name))
-        .forEach(c => wrap.appendChild(c.node));
-      btns.forEach(b => {
-        const on = b.dataset.side === state.side;
-        b.setAttribute("aria-pressed", on);
-        b.textContent = on
-          ? `${label[b.dataset.side]}: ${state.bestFirst ? "best \u2192 worst \u25BC" : "worst \u2192 best \u25B2"}`
-          : `Sort by ${label[b.dataset.side]}`;
-      });
-    }
-    btns.forEach(b => b.addEventListener("click", () => {
-      if (state.side === b.dataset.side) state.bestFirst = !state.bestFirst;
-      else { state.side = b.dataset.side; state.bestFirst = true; }
-      draw();
-    }));
     draw();
-
-    const pctBtn = document.getElementById("pct-toggle");
-    function applyPct() {
-      pctBtn.setAttribute("aria-pressed", SHOW_CMP_PCT);
-      pctBtn.textContent = SHOW_CMP_PCT ? "Hide comp%" : "Show comp%";
-      cards.forEach(c => c.fill());
-    }
-    pctBtn.addEventListener("click", () => {
-      SHOW_CMP_PCT = !SHOW_CMP_PCT;
-      try { localStorage.setItem("qb-show-pct", SHOW_CMP_PCT ? "1" : "0"); } catch (e) {}
-      applyPct();
-    });
     applyPct();
   }
 
+  // ---- Controls that live outside the team list (set up once) ----
+  const wrap = document.getElementById("teams");
+  let cards = [];
+
+  // Sorting: one button per side. Clicking the active one flips best/worst.
+  // "Best" means the highest rating on either side: the best Team QB, or the best Anti-QB
+  // (the QBs facing that defense did best, so the defense is the worst).
+  const state = { side: "team_qb", bestFirst: true };
+  const rating = (t, side) => t[side].totals.rating ?? 0;
+  const btns = document.querySelectorAll(".sort-btn");
+  const label = { team_qb: "Team QB", anti_qb: "Anti-QB" };
+  function draw() {
+    const dir = state.bestFirst ? -1 : 1;                 // best first = highest rating first
+    cards.slice()
+      .sort((a, b) => dir * (rating(a.t, state.side) - rating(b.t, state.side)) || a.t.name.localeCompare(b.t.name))
+      .forEach(c => wrap.appendChild(c.node));
+    btns.forEach(b => {
+      const on = b.dataset.side === state.side;
+      b.setAttribute("aria-pressed", on);
+      b.textContent = on
+        ? `${label[b.dataset.side]}: ${state.bestFirst ? "best \u2192 worst \u25BC" : "worst \u2192 best \u25B2"}`
+        : `Sort by ${label[b.dataset.side]}`;
+    });
+  }
+  btns.forEach(b => b.addEventListener("click", () => {
+    if (state.side === b.dataset.side) state.bestFirst = !state.bestFirst;
+    else { state.side = b.dataset.side; state.bestFirst = true; }
+    draw();
+  }));
+
+  const pctBtn = document.getElementById("pct-toggle");
+  function applyPct() {
+    pctBtn.setAttribute("aria-pressed", SHOW_CMP_PCT);
+    pctBtn.textContent = SHOW_CMP_PCT ? "Hide comp%" : "Show comp%";
+    cards.forEach(c => c.fill());
+  }
+  pctBtn.addEventListener("click", () => {
+    SHOW_CMP_PCT = !SHOW_CMP_PCT;
+    try { localStorage.setItem("qb-show-pct", SHOW_CMP_PCT ? "1" : "0"); } catch (e) {}
+    applyPct();
+  });
+
+  // ---- Seasons: data/seasons.json lists them; each season is data/<year>.json ----
+  const tabsEl = document.getElementById("season-tabs");
+  const cache = {};
+  let seasons = [], shown = null;
+
+  function loadSeason(year) {
+    if (cache[year]) return Promise.resolve(cache[year]);
+    return fetch(`data/${year}.json`, { cache: "no-cache" })
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(d => (cache[year] = d));
+  }
+  function drawTabs() {
+    tabsEl.hidden = seasons.length < 2;          // only shown once there is a past season
+    tabsEl.innerHTML = seasons.map(y =>
+      `<a href="#${y}" class="season-tab" ${y === shown ? 'aria-current="page"' : ""}>${y}</a>`).join("");
+  }
+  function show(year) {
+    if (!seasons.includes(year)) year = seasons[0];
+    if (year === shown) return;
+    loadSeason(year).then(d => { shown = year; render(d); drawTabs(); })
+      .catch(() => fail(`Couldn't load the ${year} season.`));
+  }
+  window.addEventListener("hashchange", () => show(parseInt(location.hash.slice(1), 10)));
+
   function fail(msg) { document.getElementById("meta").textContent = msg; }
 
-  if (window.REPORT_DATA) {
-    render(window.REPORT_DATA);
-  } else {
-    fetch("data/report.json", { cache: "no-cache" })
-      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(render)
-      .catch(() => fail("Couldn't load data/report.json. If you opened this file directly, run a local server instead (see README)."));
-  }
+  fetch("data/seasons.json", { cache: "no-cache" })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(idx => {
+      seasons = idx.seasons.slice().sort((a, b) => b - a);   // newest first
+      show(parseInt(location.hash.slice(1), 10));
+    })
+    .catch(() => fail("Couldn't load the data. If you opened this file directly, run a local server instead (see README)."));
 })();
