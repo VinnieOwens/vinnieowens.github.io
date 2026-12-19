@@ -2,8 +2,9 @@ name: Update NFL QB report data
 
 on:
   schedule:
-    # Tuesdays and Fridays at 14:17 UTC (morning in the US): after Monday and Thursday night games.
-    - cron: "17 14 * * 2,5"
+    # Once a week, Tuesdays at 14:17 UTC (7:17 a.m. Mountain), after Monday night's game.
+    # The script only counts weeks where every game is final, so a late or early run is harmless.
+    - cron: "17 14 * * 2"
   workflow_dispatch: {}   # adds a "Run workflow" button on the Actions tab
 
 permissions:

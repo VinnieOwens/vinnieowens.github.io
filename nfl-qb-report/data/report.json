@@ -1,18 +1,18 @@
 {
  "season": 2026,
- "through_week": 15,
+ "through_week": 14,
  "includes_playoffs": false,
- "generated_utc": "2026-12-18 18:58 UTC",
+ "generated_utc": "2026-12-19 06:12 UTC",
  "league": {
-  "cmp": 8707,
-  "att": 13649,
-  "pass_yds": 98140,
-  "pass_td": 631,
-  "int": 311,
-  "rush_att": 1601,
-  "rush_yds": 6627,
+  "cmp": 8654,
+  "att": 13571,
+  "pass_yds": 97522,
+  "pass_td": 626,
+  "int": 310,
+  "rush_att": 1594,
+  "rush_yds": 6606,
   "rush_td": 78,
-  "rating": 91.1
+  "rating": 91.0
  },
  "teams": [
   {
@@ -5441,30 +5441,30 @@
    "color": "#0080C6",
    "team_qb": {
     "totals": {
-     "cmp": 252,
-     "att": 415,
-     "pass_yds": 2807,
-     "pass_td": 14,
+     "cmp": 223,
+     "att": 370,
+     "pass_yds": 2516,
+     "pass_td": 12,
      "int": 15,
-     "rush_att": 69,
-     "rush_yds": 377,
+     "rush_att": 66,
+     "rush_yds": 369,
      "rush_td": 3,
-     "rating": 77.1
+     "rating": 74.6
     },
     "players": [
      {
       "name": "Justin Herbert",
       "pos": "QB",
-      "games": 13,
-      "cmp": 235,
-      "att": 373,
-      "pass_yds": 2603,
-      "pass_td": 13,
+      "games": 12,
+      "cmp": 206,
+      "att": 328,
+      "pass_yds": 2312,
+      "pass_td": 11,
       "int": 14,
-      "rush_att": 64,
-      "rush_yds": 352,
+      "rush_att": 61,
+      "rush_yds": 344,
       "rush_td": 3,
-      "rating": 79.6
+      "rating": 77.2
      },
      {
       "name": "DJ Uiagalelei",
@@ -5498,15 +5498,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 287,
-     "att": 432,
-     "pass_yds": 3418,
-     "pass_td": 23,
-     "int": 11,
-     "rush_att": 55,
-     "rush_yds": 154,
+     "cmp": 263,
+     "att": 399,
+     "pass_yds": 3091,
+     "pass_td": 20,
+     "int": 10,
+     "rush_att": 51,
+     "rush_yds": 141,
      "rush_td": 3,
-     "rating": 97.6
+     "rating": 95.6
     },
     "games": [
      {
@@ -5778,36 +5778,6 @@
       "rush_yds": 0,
       "rush_td": 0,
       "rating": 87.5
-     },
-     {
-      "week": 15,
-      "offense": "SF",
-      "name": "Brock Purdy",
-      "pos": "QB",
-      "cmp": 24,
-      "att": 33,
-      "pass_yds": 327,
-      "pass_td": 3,
-      "int": 1,
-      "rush_att": 2,
-      "rush_yds": 15,
-      "rush_td": 0,
-      "rating": 121.7
-     },
-     {
-      "week": 15,
-      "offense": "SF",
-      "name": "Mac Jones",
-      "pos": "QB",
-      "cmp": 0,
-      "att": 0,
-      "pass_yds": 0,
-      "pass_td": 0,
-      "int": 0,
-      "rush_att": 2,
-      "rush_yds": -2,
-      "rush_td": 0,
-      "rating": null
      }
     ]
    }
@@ -8649,42 +8619,42 @@
    "color": "#AA0000",
    "team_qb": {
     "totals": {
-     "cmp": 294,
-     "att": 421,
-     "pass_yds": 3706,
-     "pass_td": 34,
-     "int": 7,
-     "rush_att": 72,
-     "rush_yds": 285,
+     "cmp": 270,
+     "att": 388,
+     "pass_yds": 3379,
+     "pass_td": 31,
+     "int": 6,
+     "rush_att": 68,
+     "rush_yds": 272,
      "rush_td": 2,
-     "rating": 116.9
+     "rating": 116.5
     },
     "players": [
      {
       "name": "Brock Purdy",
       "pos": "QB",
-      "games": 13,
-      "cmp": 275,
-      "att": 385,
-      "pass_yds": 3476,
-      "pass_td": 32,
-      "int": 6,
-      "rush_att": 56,
-      "rush_yds": 275,
+      "games": 12,
+      "cmp": 251,
+      "att": 352,
+      "pass_yds": 3149,
+      "pass_td": 29,
+      "int": 5,
+      "rush_att": 54,
+      "rush_yds": 260,
       "rush_td": 2,
-      "rating": 120.4
+      "rating": 120.3
      },
      {
       "name": "Mac Jones",
       "pos": "QB",
-      "games": 5,
+      "games": 4,
       "cmp": 19,
       "att": 36,
       "pass_yds": 230,
       "pass_td": 2,
       "int": 1,
-      "rush_att": 16,
-      "rush_yds": 10,
+      "rush_att": 14,
+      "rush_yds": 12,
       "rush_td": 0,
       "rating": 79.6
      }
@@ -8692,15 +8662,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 334,
-     "att": 515,
-     "pass_yds": 3366,
-     "pass_td": 22,
+     "cmp": 305,
+     "att": 470,
+     "pass_yds": 3075,
+     "pass_td": 20,
      "int": 14,
-     "rush_att": 38,
-     "rush_yds": 87,
+     "rush_att": 35,
+     "rush_yds": 79,
      "rush_td": 3,
-     "rating": 86.3
+     "rating": 85.2
     },
     "games": [
      {
@@ -8957,21 +8927,6 @@
       "rush_yds": -4,
       "rush_td": 0,
       "rating": 55.5
-     },
-     {
-      "week": 15,
-      "offense": "LAC",
-      "name": "Justin Herbert",
-      "pos": "QB",
-      "cmp": 29,
-      "att": 45,
-      "pass_yds": 291,
-      "pass_td": 2,
-      "int": 0,
-      "rush_att": 3,
-      "rush_yds": 8,
-      "rush_td": 0,
-      "rating": 97.5
      }
     ]
    }

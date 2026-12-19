@@ -21,7 +21,7 @@ Plain HTML, CSS and JavaScript with no build step, so it runs on GitHub Pages as
 
 ## Updating the data
 
-**Automatically (recommended).** Once the repo is on GitHub, the workflow runs every Tuesday and Friday morning. If there are new games, it commits a fresh `data/report.json` and Pages redeploys. To run it right away, open the **Actions** tab, choose **Update NFL QB report data**, then **Run workflow**.
+**Automatically (recommended).** Once the repo is on GitHub, the workflow runs once a week, on Tuesday morning after Monday night's game. If a new week has finished, it commits a fresh `data/report.json` and Pages redeploys. To run it right away, open the **Actions** tab, choose **Update NFL QB report data**, then **Run workflow**.
 
 If the workflow fails with a permissions error, go to **Settings → Actions → General → Workflow permissions** and choose **Read and write permissions**.
 
@@ -52,6 +52,7 @@ Then open http://localhost:8000/nfl-qb-report/.
 - Rushing counts only for players listed at QB, and includes kneel-downs (official scoring).
 - Mid-season trades and releases are split by week, so each stat goes to the team the player was on at the time.
 - Passer rating uses the NFL formula on the summed totals.
+- Only finished weeks count: a week is left out until all of its games are final, so every team is compared after the same weeks.
 - Regular season only. Add `--include-playoffs` to count playoff games.
 
 Data: [nflverse](https://github.com/nflverse/nflverse-data) weekly player stats.

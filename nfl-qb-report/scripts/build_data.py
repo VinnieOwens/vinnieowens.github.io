@@ -14,6 +14,8 @@ Rules (same as the original report):
   * Team QB  = every such stat, credited to the team the player was on that week.
   * Anti-QB  = the same stats, credited to the defense they were made against.
   * Passer rating uses the NFL formula on summed totals.
+  * Only finished weeks count: a week is left out until every game in it has a
+    final score, so every team is compared after the same weeks.
 """
 import argparse
 import json
@@ -25,6 +27,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 URL = "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_{season}.parquet"
+SCHEDULE_URL = "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
 STATS = ["cmp", "att", "pass_yds", "pass_td", "int", "rush_att", "rush_yds", "rush_td"]
 
 
@@ -60,9 +63,21 @@ def main():
 
     print(f"Downloading {args.season} weekly stats from nflverse...")
     s = pd.read_parquet(URL.format(season=args.season))
-    s = s[s.season_type.isin(["REG", "POST"] if args.include_playoffs else ["REG"])]
+    types = ["REG", "POST"] if args.include_playoffs else ["REG"]
+    s = s[s.season_type.isin(types)]
+
+    # Keep only weeks where every game is final, so a half-played week never shows up.
+    sched = pd.read_csv(SCHEDULE_URL, low_memory=False)
+    sched = sched[(sched.season == args.season) & sched.game_type.isin(["REG"] + (["WC", "DIV", "CON", "SB"] if args.include_playoffs else []))]
+    done_by_week = sched.groupby("week").result.apply(lambda r: r.notna().all())
+    last_done = 0
+    for wk, done in done_by_week.sort_index().items():
+        if not done:
+            break
+        last_done = int(wk)
+    s = s[s.week <= last_done]
     if s.empty:
-        sys.exit("No games found for that season yet.")
+        sys.exit("No finished weeks for that season yet.")
 
     passers = set(s.loc[s.attempts > 0, "player_id"])
     is_qb = s.position.eq("QB")
@@ -113,7 +128,7 @@ def main():
 
     report = {
         "season": args.season,
-        "through_week": int(s.week.max()),
+        "through_week": last_done,
         "includes_playoffs": args.include_playoffs,
         "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "league": totals(rows),
