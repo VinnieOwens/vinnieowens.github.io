@@ -1,18 +1,18 @@
 {
  "season": 2026,
- "through_week": 14,
+ "through_week": 15,
  "includes_playoffs": false,
- "generated_utc": "2026-12-19 06:25 UTC",
+ "generated_utc": "2026-12-22 20:26 UTC",
  "league": {
-  "cmp": 8654,
-  "att": 13571,
-  "pass_yds": 97522,
-  "pass_td": 626,
-  "int": 310,
-  "rush_att": 1594,
-  "rush_yds": 6606,
-  "rush_td": 78,
-  "rating": 91.0
+  "cmp": 9321,
+  "att": 14597,
+  "pass_yds": 104934,
+  "pass_td": 675,
+  "int": 334,
+  "rush_att": 1729,
+  "rush_yds": 7189,
+  "rush_td": 87,
+  "rating": 91.1
  },
  "teams": [
   {
@@ -22,15 +22,15 @@
    "color": "#97233F",
    "team_qb": {
     "totals": {
-     "cmp": 294,
-     "att": 459,
-     "pass_yds": 2822,
-     "pass_td": 19,
-     "int": 14,
-     "rush_att": 39,
-     "rush_yds": 118,
+     "cmp": 315,
+     "att": 499,
+     "pass_yds": 3113,
+     "pass_td": 21,
+     "int": 16,
+     "rush_att": 42,
+     "rush_yds": 123,
      "rush_td": 1,
-     "rating": 82.2
+     "rating": 81.4
     },
     "players": [
      {
@@ -62,6 +62,20 @@
       "rating": 108.5
      },
      {
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "games": 3,
+      "cmp": 32,
+      "att": 51,
+      "pass_yds": 524,
+      "pass_td": 4,
+      "int": 3,
+      "rush_att": 6,
+      "rush_yds": 19,
+      "rush_td": 0,
+      "rating": 98.8
+     },
+     {
       "name": "Josh Johnson",
       "pos": "QB",
       "games": 3,
@@ -76,32 +90,32 @@
       "rating": 54.8
      },
      {
-      "name": "Kedon Slovis",
-      "pos": "QB",
-      "games": 2,
-      "cmp": 25,
-      "att": 34,
-      "pass_yds": 407,
-      "pass_td": 4,
-      "int": 2,
-      "rush_att": 4,
-      "rush_yds": 19,
-      "rush_td": 0,
-      "rating": 127.9
-     },
-     {
       "name": "Carson Beck",
       "pos": "QB",
-      "games": 1,
-      "cmp": 11,
-      "att": 18,
-      "pass_yds": 108,
-      "pass_td": 0,
-      "int": 2,
-      "rush_att": 1,
-      "rush_yds": 1,
+      "games": 2,
+      "cmp": 24,
+      "att": 40,
+      "pass_yds": 259,
+      "pass_td": 2,
+      "int": 3,
+      "rush_att": 2,
+      "rush_yds": 6,
       "rush_td": 0,
-      "rating": 38.4
+      "rating": 64.5
+     },
+     {
+      "name": "Blake Gillikin",
+      "pos": "P",
+      "games": 1,
+      "cmp": 1,
+      "att": 1,
+      "pass_yds": 23,
+      "pass_td": 0,
+      "int": 0,
+      "rush_att": 0,
+      "rush_yds": 0,
+      "rush_td": 0,
+      "rating": 118.8
      },
      {
       "name": "Michael Wilson",
@@ -121,15 +135,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 247,
-     "att": 382,
-     "pass_yds": 2964,
-     "pass_td": 27,
-     "int": 7,
-     "rush_att": 44,
-     "rush_yds": 189,
+     "cmp": 267,
+     "att": 407,
+     "pass_yds": 3267,
+     "pass_td": 30,
+     "int": 8,
+     "rush_att": 46,
+     "rush_yds": 188,
      "rush_td": 3,
-     "rating": 104.2
+     "rating": 106.6
     },
     "games": [
      {
@@ -356,6 +370,36 @@
       "rush_yds": -4,
       "rush_td": 0,
       "rating": 63.8
+     },
+     {
+      "week": 15,
+      "offense": "NYJ",
+      "name": "Geno Smith",
+      "pos": "QB",
+      "cmp": 18,
+      "att": 23,
+      "pass_yds": 261,
+      "pass_td": 2,
+      "int": 1,
+      "rush_att": 2,
+      "rush_yds": -1,
+      "rush_td": 0,
+      "rating": 124.8
+     },
+     {
+      "week": 15,
+      "offense": "NYJ",
+      "name": "Cade Klubnik",
+      "pos": "QB",
+      "cmp": 2,
+      "att": 2,
+      "pass_yds": 42,
+      "pass_td": 1,
+      "int": 0,
+      "rush_att": 0,
+      "rush_yds": 0,
+      "rush_td": 0,
+      "rating": 158.3
      }
     ]
    }
@@ -367,15 +411,15 @@
    "color": "#A71930",
    "team_qb": {
     "totals": {
-     "cmp": 239,
-     "att": 402,
-     "pass_yds": 2730,
-     "pass_td": 14,
-     "int": 18,
-     "rush_att": 37,
-     "rush_yds": 150,
+     "cmp": 263,
+     "att": 439,
+     "pass_yds": 3039,
+     "pass_td": 17,
+     "int": 19,
+     "rush_att": 39,
+     "rush_yds": 149,
      "rush_td": 1,
-     "rating": 72.9
+     "rating": 75.7
     },
     "players": [
      {
@@ -395,16 +439,16 @@
      {
       "name": "Andy Dalton",
       "pos": "QB",
-      "games": 2,
-      "cmp": 46,
-      "att": 81,
-      "pass_yds": 503,
-      "pass_td": 3,
-      "int": 2,
-      "rush_att": 3,
-      "rush_yds": 3,
+      "games": 3,
+      "cmp": 70,
+      "att": 118,
+      "pass_yds": 812,
+      "pass_td": 6,
+      "int": 3,
+      "rush_att": 5,
+      "rush_yds": 2,
       "rush_td": 0,
-      "rating": 77.3
+      "rating": 86.5
      },
      {
       "name": "Cooper Rush",
@@ -452,15 +496,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 300,
-     "att": 444,
-     "pass_yds": 3198,
-     "pass_td": 22,
-     "int": 4,
-     "rush_att": 45,
-     "rush_yds": 99,
+     "cmp": 316,
+     "att": 468,
+     "pass_yds": 3413,
+     "pass_td": 24,
+     "int": 6,
+     "rush_att": 51,
+     "rush_yds": 120,
      "rush_td": 2,
-     "rating": 101.2
+     "rating": 100.5
     },
     "games": [
      {
@@ -702,6 +746,36 @@
       "rush_yds": 23,
       "rush_td": 0,
       "rating": 106.4
+     },
+     {
+      "week": 15,
+      "offense": "WAS",
+      "name": "Jayden Daniels",
+      "pos": "QB",
+      "cmp": 15,
+      "att": 22,
+      "pass_yds": 192,
+      "pass_td": 2,
+      "int": 2,
+      "rush_att": 6,
+      "rush_yds": 21,
+      "rush_td": 0,
+      "rating": 87.7
+     },
+     {
+      "week": 15,
+      "offense": "WAS",
+      "name": "Marcus Mariota",
+      "pos": "QB",
+      "cmp": 1,
+      "att": 2,
+      "pass_yds": 23,
+      "pass_td": 0,
+      "int": 0,
+      "rush_att": 0,
+      "rush_yds": 0,
+      "rush_td": 0,
+      "rating": 91.7
      }
     ]
    }
@@ -713,30 +787,30 @@
    "color": "#241773",
    "team_qb": {
     "totals": {
-     "cmp": 254,
-     "att": 389,
-     "pass_yds": 3012,
+     "cmp": 277,
+     "att": 426,
+     "pass_yds": 3193,
      "pass_td": 15,
-     "int": 8,
-     "rush_att": 53,
-     "rush_yds": 243,
+     "int": 9,
+     "rush_att": 58,
+     "rush_yds": 244,
      "rush_td": 2,
-     "rating": 93.0
+     "rating": 90.4
     },
     "players": [
      {
       "name": "Jacoby Brissett",
       "pos": "QB",
-      "games": 4,
-      "cmp": 89,
-      "att": 141,
-      "pass_yds": 1170,
+      "games": 5,
+      "cmp": 112,
+      "att": 178,
+      "pass_yds": 1351,
       "pass_td": 5,
-      "int": 3,
-      "rush_att": 10,
-      "rush_yds": 7,
+      "int": 4,
+      "rush_att": 15,
+      "rush_yds": 8,
       "rush_td": 0,
-      "rating": 92.2
+      "rating": 86.1
      },
      {
       "name": "Tyler Huntley",
@@ -812,15 +886,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 282,
-     "att": 424,
-     "pass_yds": 3212,
+     "cmp": 308,
+     "att": 467,
+     "pass_yds": 3421,
      "pass_td": 20,
      "int": 5,
-     "rush_att": 54,
-     "rush_yds": 225,
-     "rush_td": 3,
-     "rating": 99.9
+     "rush_att": 60,
+     "rush_yds": 244,
+     "rush_td": 4,
+     "rating": 97.4
     },
     "games": [
      {
@@ -1047,6 +1121,21 @@
       "rush_yds": 0,
       "rush_td": 0,
       "rating": 119.6
+     },
+     {
+      "week": 15,
+      "offense": "PIT",
+      "name": "Mason Rudolph",
+      "pos": "QB",
+      "cmp": 26,
+      "att": 43,
+      "pass_yds": 209,
+      "pass_td": 0,
+      "int": 0,
+      "rush_att": 6,
+      "rush_yds": 19,
+      "rush_td": 1,
+      "rating": 72.7
      }
     ]
    }
@@ -1058,30 +1147,30 @@
    "color": "#00338D",
    "team_qb": {
     "totals": {
-     "cmp": 251,
-     "att": 389,
-     "pass_yds": 3111,
-     "pass_td": 20,
-     "int": 13,
-     "rush_att": 99,
-     "rush_yds": 445,
+     "cmp": 268,
+     "att": 417,
+     "pass_yds": 3407,
+     "pass_td": 24,
+     "int": 14,
+     "rush_att": 106,
+     "rush_yds": 492,
      "rush_td": 12,
-     "rating": 92.4
+     "rating": 94.9
     },
     "players": [
      {
       "name": "Josh Allen",
       "pos": "QB",
-      "games": 13,
-      "cmp": 250,
-      "att": 388,
-      "pass_yds": 3081,
-      "pass_td": 20,
-      "int": 13,
-      "rush_att": 91,
-      "rush_yds": 452,
+      "games": 14,
+      "cmp": 267,
+      "att": 416,
+      "pass_yds": 3377,
+      "pass_td": 24,
+      "int": 14,
+      "rush_att": 98,
+      "rush_yds": 499,
       "rush_td": 12,
-      "rating": 92.1
+      "rating": 94.6
      },
      {
       "name": "Tommy Doman Jr.",
@@ -1115,15 +1204,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 279,
-     "att": 463,
-     "pass_yds": 3130,
-     "pass_td": 20,
+     "cmp": 305,
+     "att": 499,
+     "pass_yds": 3521,
+     "pass_td": 21,
      "int": 8,
-     "rush_att": 37,
-     "rush_yds": 164,
-     "rush_td": 1,
-     "rating": 87.7
+     "rush_att": 42,
+     "rush_yds": 212,
+     "rush_td": 2,
+     "rating": 89.8
     },
     "games": [
      {
@@ -1380,6 +1469,21 @@
       "rush_yds": 0,
       "rush_td": 1,
       "rating": 123.8
+     },
+     {
+      "week": 15,
+      "offense": "CHI",
+      "name": "Caleb Williams",
+      "pos": "QB",
+      "cmp": 26,
+      "att": 36,
+      "pass_yds": 391,
+      "pass_td": 1,
+      "int": 0,
+      "rush_att": 5,
+      "rush_yds": 48,
+      "rush_td": 1,
+      "rating": 116.8
      }
     ]
    }
@@ -1391,58 +1495,58 @@
    "color": "#0085CA",
    "team_qb": {
     "totals": {
-     "cmp": 296,
-     "att": 470,
-     "pass_yds": 3569,
-     "pass_td": 26,
+     "cmp": 320,
+     "att": 502,
+     "pass_yds": 3926,
+     "pass_td": 30,
      "int": 7,
-     "rush_att": 20,
-     "rush_yds": 78,
+     "rush_att": 23,
+     "rush_yds": 85,
      "rush_td": 1,
-     "rating": 98.4
+     "rating": 101.9
     },
     "players": [
      {
       "name": "Bryce Young",
       "pos": "QB",
-      "games": 13,
-      "cmp": 293,
-      "att": 465,
-      "pass_yds": 3522,
-      "pass_td": 26,
+      "games": 14,
+      "cmp": 316,
+      "att": 496,
+      "pass_yds": 3862,
+      "pass_td": 30,
       "int": 7,
-      "rush_att": 17,
-      "rush_yds": 43,
+      "rush_att": 18,
+      "rush_yds": 52,
       "rush_td": 1,
-      "rating": 98.5
+      "rating": 101.9
      },
      {
       "name": "Kenny Pickett",
       "pos": "QB",
-      "games": 3,
-      "cmp": 3,
-      "att": 5,
-      "pass_yds": 47,
+      "games": 4,
+      "cmp": 4,
+      "att": 6,
+      "pass_yds": 64,
       "pass_td": 0,
       "int": 0,
-      "rush_att": 3,
-      "rush_yds": 35,
+      "rush_att": 5,
+      "rush_yds": 33,
       "rush_td": 0,
-      "rating": 91.2
+      "rating": 102.1
      }
     ]
    },
    "anti_qb": {
     "totals": {
-     "cmp": 308,
-     "att": 473,
-     "pass_yds": 3269,
-     "pass_td": 19,
-     "int": 12,
-     "rush_att": 54,
-     "rush_yds": 220,
+     "cmp": 331,
+     "att": 513,
+     "pass_yds": 3538,
+     "pass_td": 21,
+     "int": 13,
+     "rush_att": 56,
+     "rush_yds": 219,
      "rush_td": 4,
-     "rating": 88.0
+     "rating": 87.7
     },
     "games": [
      {
@@ -1684,6 +1788,36 @@
       "rush_yds": 18,
       "rush_td": 2,
       "rating": 93.4
+     },
+     {
+      "week": 15,
+      "offense": "CIN",
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "cmp": 22,
+      "att": 37,
+      "pass_yds": 257,
+      "pass_td": 2,
+      "int": 1,
+      "rush_att": 1,
+      "rush_yds": -1,
+      "rush_td": 0,
+      "rating": 87.3
+     },
+     {
+      "week": 15,
+      "offense": "CIN",
+      "name": "Joe Flacco",
+      "pos": "QB",
+      "cmp": 1,
+      "att": 3,
+      "pass_yds": 12,
+      "pass_td": 0,
+      "int": 0,
+      "rush_att": 1,
+      "rush_yds": 0,
+      "rush_td": 0,
+      "rating": 46.5
      }
     ]
    }
@@ -1695,30 +1829,30 @@
    "color": "#0B162A",
    "team_qb": {
     "totals": {
-     "cmp": 286,
-     "att": 438,
-     "pass_yds": 3292,
-     "pass_td": 19,
+     "cmp": 312,
+     "att": 474,
+     "pass_yds": 3683,
+     "pass_td": 20,
      "int": 11,
-     "rush_att": 58,
-     "rush_yds": 217,
-     "rush_td": 3,
-     "rating": 91.8
+     "rush_att": 63,
+     "rush_yds": 265,
+     "rush_td": 4,
+     "rating": 93.7
     },
     "players": [
      {
       "name": "Caleb Williams",
       "pos": "QB",
-      "games": 10,
-      "cmp": 209,
-      "att": 321,
-      "pass_yds": 2528,
-      "pass_td": 17,
+      "games": 11,
+      "cmp": 235,
+      "att": 357,
+      "pass_yds": 2919,
+      "pass_td": 18,
       "int": 7,
-      "rush_att": 46,
-      "rush_yds": 189,
-      "rush_td": 2,
-      "rating": 97.7
+      "rush_att": 51,
+      "rush_yds": 237,
+      "rush_td": 3,
+      "rating": 99.6
      },
      {
       "name": "Tyson Bagent",
@@ -1752,15 +1886,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 253,
-     "att": 421,
-     "pass_yds": 3119,
-     "pass_td": 16,
-     "int": 12,
-     "rush_att": 36,
-     "rush_yds": 221,
+     "cmp": 270,
+     "att": 449,
+     "pass_yds": 3415,
+     "pass_td": 20,
+     "int": 13,
+     "rush_att": 43,
+     "rush_yds": 268,
      "rush_td": 4,
-     "rating": 83.8
+     "rating": 86.7
     },
     "games": [
      {
@@ -2017,6 +2151,21 @@
       "rush_yds": 15,
       "rush_td": 0,
       "rating": 84.9
+     },
+     {
+      "week": 15,
+      "offense": "BUF",
+      "name": "Josh Allen",
+      "pos": "QB",
+      "cmp": 17,
+      "att": 28,
+      "pass_yds": 296,
+      "pass_td": 4,
+      "int": 1,
+      "rush_att": 7,
+      "rush_yds": 47,
+      "rush_td": 0,
+      "rating": 121.4
      }
     ]
    }
@@ -2028,58 +2177,58 @@
    "color": "#FB4F14",
    "team_qb": {
     "totals": {
-     "cmp": 338,
-     "att": 477,
-     "pass_yds": 3782,
-     "pass_td": 30,
-     "int": 7,
-     "rush_att": 41,
-     "rush_yds": 139,
+     "cmp": 361,
+     "att": 517,
+     "pass_yds": 4051,
+     "pass_td": 32,
+     "int": 8,
+     "rush_att": 43,
+     "rush_yds": 138,
      "rush_td": 5,
-     "rating": 109.0
+     "rating": 107.1
     },
     "players": [
      {
       "name": "Joe Burrow",
       "pos": "QB",
-      "games": 13,
-      "cmp": 337,
-      "att": 476,
-      "pass_yds": 3759,
-      "pass_td": 30,
-      "int": 7,
-      "rush_att": 41,
-      "rush_yds": 139,
+      "games": 14,
+      "cmp": 359,
+      "att": 513,
+      "pass_yds": 4016,
+      "pass_td": 32,
+      "int": 8,
+      "rush_att": 42,
+      "rush_yds": 138,
       "rush_td": 5,
-      "rating": 108.9
+      "rating": 107.3
      },
      {
       "name": "Joe Flacco",
       "pos": "QB",
-      "games": 1,
-      "cmp": 1,
-      "att": 1,
-      "pass_yds": 23,
+      "games": 2,
+      "cmp": 2,
+      "att": 4,
+      "pass_yds": 35,
       "pass_td": 0,
       "int": 0,
-      "rush_att": 0,
+      "rush_att": 1,
       "rush_yds": 0,
       "rush_td": 0,
-      "rating": 118.8
+      "rating": 80.2
      }
     ]
    },
    "anti_qb": {
     "totals": {
-     "cmp": 266,
-     "att": 434,
-     "pass_yds": 3113,
-     "pass_td": 16,
+     "cmp": 290,
+     "att": 466,
+     "pass_yds": 3470,
+     "pass_td": 20,
      "int": 8,
-     "rush_att": 63,
-     "rush_yds": 423,
+     "rush_att": 66,
+     "rush_yds": 430,
      "rush_td": 2,
-     "rating": 87.7
+     "rating": 92.1
     },
     "games": [
      {
@@ -2321,6 +2470,36 @@
       "rush_yds": 22,
       "rush_td": 0,
       "rating": 73.5
+     },
+     {
+      "week": 15,
+      "offense": "CAR",
+      "name": "Bryce Young",
+      "pos": "QB",
+      "cmp": 23,
+      "att": 31,
+      "pass_yds": 340,
+      "pass_td": 4,
+      "int": 0,
+      "rush_att": 1,
+      "rush_yds": 9,
+      "rush_td": 0,
+      "rating": 149.2
+     },
+     {
+      "week": 15,
+      "offense": "CAR",
+      "name": "Kenny Pickett",
+      "pos": "QB",
+      "cmp": 1,
+      "att": 1,
+      "pass_yds": 17,
+      "pass_td": 0,
+      "int": 0,
+      "rush_att": 2,
+      "rush_yds": -2,
+      "rush_td": 0,
+      "rating": 118.8
      }
     ]
    }
@@ -2332,15 +2511,15 @@
    "color": "#311D00",
    "team_qb": {
     "totals": {
-     "cmp": 278,
-     "att": 415,
-     "pass_yds": 3131,
+     "cmp": 293,
+     "att": 440,
+     "pass_yds": 3339,
      "pass_td": 13,
-     "int": 4,
-     "rush_att": 88,
-     "rush_yds": 418,
+     "int": 6,
+     "rush_att": 96,
+     "rush_yds": 440,
      "rush_td": 2,
-     "rating": 95.8
+     "rating": 93.4
     },
     "players": [
      {
@@ -2360,30 +2539,30 @@
      {
       "name": "Shedeur Sanders",
       "pos": "QB",
-      "games": 6,
-      "cmp": 66,
-      "att": 89,
-      "pass_yds": 743,
+      "games": 7,
+      "cmp": 81,
+      "att": 114,
+      "pass_yds": 951,
       "pass_td": 5,
-      "int": 0,
-      "rush_att": 25,
-      "rush_yds": 126,
+      "int": 2,
+      "rush_att": 33,
+      "rush_yds": 148,
       "rush_td": 0,
-      "rating": 117.4
+      "rating": 103.4
      }
     ]
    },
    "anti_qb": {
     "totals": {
-     "cmp": 256,
-     "att": 438,
-     "pass_yds": 2946,
-     "pass_td": 18,
+     "cmp": 267,
+     "att": 456,
+     "pass_yds": 3079,
+     "pass_td": 19,
      "int": 8,
-     "rush_att": 43,
-     "rush_yds": 150,
+     "rush_att": 51,
+     "rush_yds": 144,
      "rush_td": 0,
-     "rating": 84.9
+     "rating": 85.6
     },
     "games": [
      {
@@ -2610,6 +2789,36 @@
       "rush_yds": 0,
       "rush_td": 0,
       "rating": 90.5
+     },
+     {
+      "week": 15,
+      "offense": "NYG",
+      "name": "J.J. McCarthy",
+      "pos": "QB",
+      "cmp": 11,
+      "att": 18,
+      "pass_yds": 133,
+      "pass_td": 1,
+      "int": 0,
+      "rush_att": 7,
+      "rush_yds": -8,
+      "rush_td": 0,
+      "rating": 102.3
+     },
+     {
+      "week": 15,
+      "offense": "NYG",
+      "name": "Jameis Winston",
+      "pos": "QB",
+      "cmp": 0,
+      "att": 0,
+      "pass_yds": 0,
+      "pass_td": 0,
+      "int": 0,
+      "rush_att": 1,
+      "rush_yds": 2,
+      "rush_td": 0,
+      "rating": null
      }
     ]
    }
@@ -2621,30 +2830,30 @@
    "color": "#003594",
    "team_qb": {
     "totals": {
-     "cmp": 313,
-     "att": 475,
-     "pass_yds": 3553,
+     "cmp": 328,
+     "att": 500,
+     "pass_yds": 3734,
      "pass_td": 28,
      "int": 9,
-     "rush_att": 39,
-     "rush_yds": 158,
-     "rush_td": 3,
-     "rating": 99.9
+     "rush_att": 46,
+     "rush_yds": 206,
+     "rush_td": 6,
+     "rating": 99.0
     },
     "players": [
      {
       "name": "Dak Prescott",
       "pos": "QB",
-      "games": 13,
-      "cmp": 311,
-      "att": 472,
-      "pass_yds": 3533,
+      "games": 14,
+      "cmp": 326,
+      "att": 497,
+      "pass_yds": 3714,
       "pass_td": 28,
       "int": 9,
-      "rush_att": 39,
-      "rush_yds": 158,
-      "rush_td": 3,
-      "rating": 100.0
+      "rush_att": 46,
+      "rush_yds": 206,
+      "rush_td": 6,
+      "rating": 99.1
      },
      {
       "name": "Sam Howell",
@@ -2664,15 +2873,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 268,
-     "att": 399,
-     "pass_yds": 3238,
-     "pass_td": 24,
+     "cmp": 292,
+     "att": 427,
+     "pass_yds": 3418,
+     "pass_td": 26,
      "int": 5,
-     "rush_att": 53,
-     "rush_yds": 289,
+     "rush_att": 55,
+     "rush_yds": 287,
      "rush_td": 3,
-     "rating": 106.7
+     "rating": 107.8
     },
     "games": [
      {
@@ -2929,6 +3138,21 @@
       "rush_yds": 8,
       "rush_td": 0,
       "rating": 102.4
+     },
+     {
+      "week": 15,
+      "offense": "LA",
+      "name": "Matthew Stafford",
+      "pos": "QB",
+      "cmp": 24,
+      "att": 28,
+      "pass_yds": 180,
+      "pass_td": 2,
+      "int": 0,
+      "rush_att": 2,
+      "rush_yds": -2,
+      "rush_td": 0,
+      "rating": 117.3
      }
     ]
    }
@@ -2940,30 +3164,30 @@
    "color": "#FB4F14",
    "team_qb": {
     "totals": {
-     "cmp": 263,
-     "att": 428,
-     "pass_yds": 2710,
-     "pass_td": 16,
-     "int": 8,
-     "rush_att": 53,
+     "cmp": 293,
+     "att": 470,
+     "pass_yds": 3036,
+     "pass_td": 19,
+     "int": 10,
+     "rush_att": 57,
      "rush_yds": 133,
      "rush_td": 2,
-     "rating": 84.3
+     "rating": 85.6
     },
     "players": [
      {
       "name": "Bo Nix",
       "pos": "QB",
-      "games": 13,
-      "cmp": 262,
-      "att": 426,
-      "pass_yds": 2696,
-      "pass_td": 16,
-      "int": 8,
-      "rush_att": 51,
+      "games": 14,
+      "cmp": 292,
+      "att": 468,
+      "pass_yds": 3022,
+      "pass_td": 19,
+      "int": 10,
+      "rush_att": 55,
       "rush_yds": 135,
       "rush_td": 2,
-      "rating": 84.4
+      "rating": 85.6
      },
      {
       "name": "Jarrett Stidham",
@@ -2983,15 +3207,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 269,
-     "att": 460,
-     "pass_yds": 2991,
-     "pass_td": 20,
-     "int": 9,
-     "rush_att": 47,
-     "rush_yds": 230,
-     "rush_td": 1,
-     "rating": 84.2
+     "cmp": 286,
+     "att": 484,
+     "pass_yds": 3215,
+     "pass_td": 22,
+     "int": 10,
+     "rush_att": 51,
+     "rush_yds": 300,
+     "rush_td": 2,
+     "rating": 85.5
     },
     "games": [
      {
@@ -3188,6 +3412,21 @@
       "rush_yds": 26,
       "rush_td": 0,
       "rating": 71.6
+     },
+     {
+      "week": 15,
+      "offense": "LV",
+      "name": "Fernando Mendoza",
+      "pos": "QB",
+      "cmp": 17,
+      "att": 24,
+      "pass_yds": 224,
+      "pass_td": 2,
+      "int": 1,
+      "rush_att": 4,
+      "rush_yds": 70,
+      "rush_td": 1,
+      "rating": 110.4
      }
     ]
    }
@@ -3199,30 +3438,30 @@
    "color": "#0076B6",
    "team_qb": {
     "totals": {
-     "cmp": 296,
-     "att": 433,
-     "pass_yds": 3601,
+     "cmp": 315,
+     "att": 459,
+     "pass_yds": 3768,
      "pass_td": 24,
      "int": 5,
-     "rush_att": 43,
-     "rush_yds": 57,
+     "rush_att": 44,
+     "rush_yds": 56,
      "rush_td": 2,
-     "rating": 107.4
+     "rating": 106.4
     },
     "players": [
      {
       "name": "Jared Goff",
       "pos": "QB",
-      "games": 13,
-      "cmp": 293,
-      "att": 430,
-      "pass_yds": 3573,
+      "games": 14,
+      "cmp": 312,
+      "att": 456,
+      "pass_yds": 3740,
       "pass_td": 24,
       "int": 5,
-      "rush_att": 40,
-      "rush_yds": 59,
+      "rush_att": 41,
+      "rush_yds": 58,
       "rush_td": 2,
-      "rating": 107.2
+      "rating": 106.2
      },
      {
       "name": "Jack Fox",
@@ -3256,15 +3495,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 320,
-     "att": 499,
-     "pass_yds": 3435,
-     "pass_td": 26,
-     "int": 9,
-     "rush_att": 53,
-     "rush_yds": 270,
+     "cmp": 355,
+     "att": 543,
+     "pass_yds": 3697,
+     "pass_td": 29,
+     "int": 11,
+     "rush_att": 54,
+     "rush_yds": 273,
      "rush_td": 2,
-     "rating": 94.1
+     "rating": 94.3
     },
     "games": [
      {
@@ -3521,6 +3760,21 @@
       "rush_yds": 33,
       "rush_td": 0,
       "rating": 105.8
+     },
+     {
+      "week": 15,
+      "offense": "MIN",
+      "name": "Kirk Cousins",
+      "pos": "QB",
+      "cmp": 35,
+      "att": 44,
+      "pass_yds": 262,
+      "pass_td": 3,
+      "int": 2,
+      "rush_att": 1,
+      "rush_yds": 3,
+      "rush_td": 0,
+      "rating": 95.3
      }
     ]
    }
@@ -3532,58 +3786,58 @@
    "color": "#203731",
    "team_qb": {
     "totals": {
-     "cmp": 294,
-     "att": 465,
-     "pass_yds": 3665,
-     "pass_td": 27,
+     "cmp": 316,
+     "att": 497,
+     "pass_yds": 3891,
+     "pass_td": 29,
      "int": 10,
-     "rush_att": 18,
-     "rush_yds": 28,
-     "rush_td": 3,
-     "rating": 98.0
+     "rush_att": 27,
+     "rush_yds": 75,
+     "rush_td": 4,
+     "rating": 98.8
     },
     "players": [
      {
       "name": "Jordan Love",
       "pos": "QB",
-      "games": 13,
-      "cmp": 293,
-      "att": 463,
-      "pass_yds": 3662,
-      "pass_td": 27,
+      "games": 14,
+      "cmp": 314,
+      "att": 494,
+      "pass_yds": 3877,
+      "pass_td": 29,
       "int": 10,
-      "rush_att": 16,
-      "rush_yds": 30,
-      "rush_td": 3,
-      "rating": 98.2
+      "rush_att": 22,
+      "rush_yds": 77,
+      "rush_td": 4,
+      "rating": 98.9
      },
      {
       "name": "Tyrod Taylor",
       "pos": "QB",
-      "games": 2,
-      "cmp": 1,
-      "att": 2,
-      "pass_yds": 3,
+      "games": 3,
+      "cmp": 2,
+      "att": 3,
+      "pass_yds": 14,
       "pass_td": 0,
       "int": 0,
-      "rush_att": 2,
+      "rush_att": 5,
       "rush_yds": -2,
       "rush_td": 0,
-      "rating": 56.2
+      "rating": 77.1
      }
     ]
    },
    "anti_qb": {
     "totals": {
-     "cmp": 280,
-     "att": 437,
-     "pass_yds": 2804,
-     "pass_td": 21,
+     "cmp": 289,
+     "att": 452,
+     "pass_yds": 2914,
+     "pass_td": 22,
      "int": 17,
-     "rush_att": 49,
-     "rush_yds": 193,
+     "rush_att": 54,
+     "rush_yds": 231,
      "rush_td": 1,
-     "rating": 82.0
+     "rating": 82.8
     },
     "games": [
      {
@@ -3825,6 +4079,21 @@
       "rush_yds": 49,
       "rush_td": 1,
       "rating": 125.0
+     },
+     {
+      "week": 15,
+      "offense": "MIA",
+      "name": "Malik Willis",
+      "pos": "QB",
+      "cmp": 9,
+      "att": 15,
+      "pass_yds": 110,
+      "pass_td": 1,
+      "int": 0,
+      "rush_att": 5,
+      "rush_yds": 38,
+      "rush_td": 0,
+      "rating": 104.9
      }
     ]
    }
@@ -3836,30 +4105,30 @@
    "color": "#03202F",
    "team_qb": {
     "totals": {
-     "cmp": 307,
-     "att": 482,
-     "pass_yds": 3511,
-     "pass_td": 26,
-     "int": 6,
-     "rush_att": 40,
-     "rush_yds": 186,
+     "cmp": 334,
+     "att": 527,
+     "pass_yds": 3746,
+     "pass_td": 27,
+     "int": 8,
+     "rush_att": 43,
+     "rush_yds": 201,
      "rush_td": 1,
-     "rating": 98.3
+     "rating": 95.3
     },
     "players": [
      {
       "name": "C.J. Stroud",
       "pos": "QB",
-      "games": 13,
-      "cmp": 305,
-      "att": 478,
-      "pass_yds": 3494,
-      "pass_td": 26,
-      "int": 6,
-      "rush_att": 38,
-      "rush_yds": 188,
+      "games": 14,
+      "cmp": 332,
+      "att": 523,
+      "pass_yds": 3729,
+      "pass_td": 27,
+      "int": 8,
+      "rush_att": 41,
+      "rush_yds": 203,
       "rush_td": 1,
-      "rating": 98.6
+      "rating": 95.5
      },
      {
       "name": "Davis Mills",
@@ -3893,15 +4162,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 260,
-     "att": 418,
-     "pass_yds": 3128,
+     "cmp": 271,
+     "att": 441,
+     "pass_yds": 3208,
      "pass_td": 15,
-     "int": 7,
-     "rush_att": 50,
-     "rush_yds": 194,
+     "int": 8,
+     "rush_att": 54,
+     "rush_yds": 201,
      "rush_td": 4,
-     "rating": 90.1
+     "rating": 87.4
     },
     "games": [
      {
@@ -4143,6 +4412,21 @@
       "rush_yds": 75,
       "rush_td": 0,
       "rating": 99.9
+     },
+     {
+      "week": 15,
+      "offense": "JAX",
+      "name": "Quinn Ewers",
+      "pos": "QB",
+      "cmp": 11,
+      "att": 23,
+      "pass_yds": 80,
+      "pass_td": 0,
+      "int": 1,
+      "rush_att": 4,
+      "rush_yds": 7,
+      "rush_td": 0,
+      "rating": 38.3
      }
     ]
    }
@@ -4154,15 +4438,15 @@
    "color": "#002C5F",
    "team_qb": {
     "totals": {
-     "cmp": 240,
-     "att": 411,
-     "pass_yds": 2390,
+     "cmp": 258,
+     "att": 443,
+     "pass_yds": 2535,
      "pass_td": 10,
      "int": 14,
-     "rush_att": 59,
-     "rush_yds": 218,
-     "rush_td": 2,
-     "rating": 68.9
+     "rush_att": 67,
+     "rush_yds": 264,
+     "rush_td": 3,
+     "rating": 68.8
     },
     "players": [
      {
@@ -4182,30 +4466,30 @@
      {
       "name": "Anthony Richardson",
       "pos": "QB",
-      "games": 4,
-      "cmp": 35,
-      "att": 60,
-      "pass_yds": 416,
+      "games": 5,
+      "cmp": 53,
+      "att": 92,
+      "pass_yds": 561,
       "pass_td": 3,
       "int": 1,
-      "rush_att": 25,
-      "rush_yds": 120,
-      "rush_td": 1,
-      "rating": 89.3
+      "rush_att": 33,
+      "rush_yds": 166,
+      "rush_td": 2,
+      "rating": 81.8
      }
     ]
    },
    "anti_qb": {
     "totals": {
-     "cmp": 231,
-     "att": 372,
-     "pass_yds": 2966,
-     "pass_td": 21,
+     "cmp": 256,
+     "att": 409,
+     "pass_yds": 3215,
+     "pass_td": 23,
      "int": 5,
-     "rush_att": 46,
-     "rush_yds": 223,
+     "rush_att": 50,
+     "rush_yds": 231,
      "rush_td": 3,
-     "rating": 100.3
+     "rating": 100.6
     },
     "games": [
      {
@@ -4492,6 +4776,21 @@
       "rush_yds": 0,
       "rush_td": 0,
       "rating": 91.1
+     },
+     {
+      "week": 15,
+      "offense": "TEN",
+      "name": "Cam Ward",
+      "pos": "QB",
+      "cmp": 25,
+      "att": 37,
+      "pass_yds": 249,
+      "pass_td": 2,
+      "int": 0,
+      "rush_att": 4,
+      "rush_yds": 8,
+      "rush_td": 0,
+      "rating": 104.4
      }
     ]
    }
@@ -4503,15 +4802,15 @@
    "color": "#006778",
    "team_qb": {
     "totals": {
-     "cmp": 257,
-     "att": 406,
-     "pass_yds": 3175,
+     "cmp": 268,
+     "att": 429,
+     "pass_yds": 3255,
      "pass_td": 23,
-     "int": 11,
-     "rush_att": 45,
-     "rush_yds": 159,
+     "int": 12,
+     "rush_att": 49,
+     "rush_yds": 166,
      "rush_td": 2,
-     "rating": 95.0
+     "rating": 92.0
     },
     "players": [
      {
@@ -4531,16 +4830,16 @@
      {
       "name": "Quinn Ewers",
       "pos": "QB",
-      "games": 1,
-      "cmp": 1,
-      "att": 3,
-      "pass_yds": 8,
+      "games": 2,
+      "cmp": 12,
+      "att": 26,
+      "pass_yds": 88,
       "pass_td": 0,
-      "int": 0,
-      "rush_att": 0,
-      "rush_yds": 0,
+      "int": 1,
+      "rush_att": 4,
+      "rush_yds": 7,
       "rush_td": 0,
-      "rating": 42.4
+      "rating": 38.6
      },
      {
       "name": "Nick Mullens",
@@ -4560,15 +4859,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 281,
-     "att": 439,
-     "pass_yds": 3029,
-     "pass_td": 15,
-     "int": 13,
-     "rush_att": 56,
-     "rush_yds": 225,
+     "cmp": 308,
+     "att": 484,
+     "pass_yds": 3264,
+     "pass_td": 16,
+     "int": 15,
+     "rush_att": 59,
+     "rush_yds": 240,
      "rush_td": 3,
-     "rating": 83.2
+     "rating": 81.3
     },
     "games": [
      {
@@ -4840,6 +5139,21 @@
       "rush_yds": 6,
       "rush_td": 0,
       "rating": 73.1
+     },
+     {
+      "week": 15,
+      "offense": "HOU",
+      "name": "C.J. Stroud",
+      "pos": "QB",
+      "cmp": 27,
+      "att": 45,
+      "pass_yds": 235,
+      "pass_td": 1,
+      "int": 2,
+      "rush_att": 3,
+      "rush_yds": 15,
+      "rush_td": 0,
+      "rating": 62.7
      }
     ]
    }
@@ -4851,30 +5165,30 @@
    "color": "#E31837",
    "team_qb": {
     "totals": {
-     "cmp": 289,
-     "att": 444,
-     "pass_yds": 3441,
+     "cmp": 302,
+     "att": 471,
+     "pass_yds": 3550,
      "pass_td": 24,
      "int": 8,
-     "rush_att": 42,
-     "rush_yds": 147,
+     "rush_att": 45,
+     "rush_yds": 168,
      "rush_td": 1,
-     "rating": 99.1
+     "rating": 96.8
     },
     "players": [
      {
       "name": "Patrick Mahomes",
       "pos": "QB",
-      "games": 13,
-      "cmp": 289,
-      "att": 443,
-      "pass_yds": 3441,
+      "games": 14,
+      "cmp": 302,
+      "att": 470,
+      "pass_yds": 3550,
       "pass_td": 24,
       "int": 8,
-      "rush_att": 37,
-      "rush_yds": 150,
+      "rush_att": 40,
+      "rush_yds": 171,
       "rush_td": 1,
-      "rating": 99.3
+      "rating": 97.0
      },
      {
       "name": "Justin Fields",
@@ -4894,15 +5208,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 255,
-     "att": 424,
-     "pass_yds": 2629,
-     "pass_td": 9,
+     "cmp": 278,
+     "att": 460,
+     "pass_yds": 2884,
+     "pass_td": 11,
      "int": 9,
-     "rush_att": 48,
-     "rush_yds": 232,
+     "rush_att": 50,
+     "rush_yds": 234,
      "rush_td": 1,
-     "rating": 76.3
+     "rating": 78.4
     },
     "games": [
      {
@@ -5099,6 +5413,21 @@
       "rush_yds": 20,
       "rush_td": 1,
       "rating": 85.0
+     },
+     {
+      "week": 15,
+      "offense": "NE",
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "cmp": 23,
+      "att": 36,
+      "pass_yds": 255,
+      "pass_td": 2,
+      "int": 0,
+      "rush_att": 2,
+      "rush_yds": 2,
+      "rush_td": 0,
+      "rating": 103.4
      }
     ]
    }
@@ -5110,15 +5439,15 @@
    "color": "#000000",
    "team_qb": {
     "totals": {
-     "cmp": 279,
-     "att": 451,
-     "pass_yds": 3293,
-     "pass_td": 25,
-     "int": 9,
-     "rush_att": 43,
-     "rush_yds": 83,
-     "rush_td": 3,
-     "rating": 94.2
+     "cmp": 296,
+     "att": 475,
+     "pass_yds": 3517,
+     "pass_td": 27,
+     "int": 10,
+     "rush_att": 47,
+     "rush_yds": 153,
+     "rush_td": 4,
+     "rating": 95.0
     },
     "players": [
      {
@@ -5138,16 +5467,16 @@
      {
       "name": "Fernando Mendoza",
       "pos": "QB",
-      "games": 5,
-      "cmp": 69,
-      "att": 122,
-      "pass_yds": 843,
-      "pass_td": 4,
-      "int": 1,
-      "rush_att": 21,
-      "rush_yds": 76,
-      "rush_td": 1,
-      "rating": 85.5
+      "games": 6,
+      "cmp": 86,
+      "att": 146,
+      "pass_yds": 1067,
+      "pass_td": 6,
+      "int": 2,
+      "rush_att": 25,
+      "rush_yds": 146,
+      "rush_td": 2,
+      "rating": 89.6
      },
      {
       "name": "Aidan O'Connell",
@@ -5195,15 +5524,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 258,
-     "att": 395,
-     "pass_yds": 3245,
-     "pass_td": 27,
-     "int": 9,
-     "rush_att": 63,
+     "cmp": 288,
+     "att": 437,
+     "pass_yds": 3571,
+     "pass_td": 30,
+     "int": 11,
+     "rush_att": 67,
      "rush_yds": 249,
      "rush_td": 4,
-     "rating": 104.0
+     "rating": 103.4
     },
     "games": [
      {
@@ -5430,6 +5759,21 @@
       "rush_yds": 57,
       "rush_td": 1,
       "rating": 125.8
+     },
+     {
+      "week": 15,
+      "offense": "DEN",
+      "name": "Bo Nix",
+      "pos": "QB",
+      "cmp": 30,
+      "att": 42,
+      "pass_yds": 326,
+      "pass_td": 3,
+      "int": 2,
+      "rush_att": 4,
+      "rush_yds": 0,
+      "rush_td": 0,
+      "rating": 97.9
      }
     ]
    }
@@ -5441,30 +5785,30 @@
    "color": "#0080C6",
    "team_qb": {
     "totals": {
-     "cmp": 223,
-     "att": 370,
-     "pass_yds": 2516,
-     "pass_td": 12,
+     "cmp": 252,
+     "att": 415,
+     "pass_yds": 2807,
+     "pass_td": 14,
      "int": 15,
-     "rush_att": 66,
-     "rush_yds": 369,
+     "rush_att": 69,
+     "rush_yds": 377,
      "rush_td": 3,
-     "rating": 74.6
+     "rating": 77.1
     },
     "players": [
      {
       "name": "Justin Herbert",
       "pos": "QB",
-      "games": 12,
-      "cmp": 206,
-      "att": 328,
-      "pass_yds": 2312,
-      "pass_td": 11,
+      "games": 13,
+      "cmp": 235,
+      "att": 373,
+      "pass_yds": 2603,
+      "pass_td": 13,
       "int": 14,
-      "rush_att": 61,
-      "rush_yds": 344,
+      "rush_att": 64,
+      "rush_yds": 352,
       "rush_td": 3,
-      "rating": 77.2
+      "rating": 79.6
      },
      {
       "name": "DJ Uiagalelei",
@@ -5498,15 +5842,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 263,
-     "att": 399,
-     "pass_yds": 3091,
-     "pass_td": 20,
-     "int": 10,
-     "rush_att": 51,
-     "rush_yds": 141,
+     "cmp": 287,
+     "att": 432,
+     "pass_yds": 3418,
+     "pass_td": 23,
+     "int": 11,
+     "rush_att": 55,
+     "rush_yds": 154,
      "rush_td": 3,
-     "rating": 95.6
+     "rating": 97.6
     },
     "games": [
      {
@@ -5778,6 +6122,36 @@
       "rush_yds": 0,
       "rush_td": 0,
       "rating": 87.5
+     },
+     {
+      "week": 15,
+      "offense": "SF",
+      "name": "Brock Purdy",
+      "pos": "QB",
+      "cmp": 24,
+      "att": 33,
+      "pass_yds": 327,
+      "pass_td": 3,
+      "int": 1,
+      "rush_att": 2,
+      "rush_yds": 15,
+      "rush_td": 0,
+      "rating": 121.7
+     },
+     {
+      "week": 15,
+      "offense": "SF",
+      "name": "Mac Jones",
+      "pos": "QB",
+      "cmp": 0,
+      "att": 0,
+      "pass_yds": 0,
+      "pass_td": 0,
+      "int": 0,
+      "rush_att": 2,
+      "rush_yds": -2,
+      "rush_td": 0,
+      "rating": null
      }
     ]
    }
@@ -5789,30 +6163,30 @@
    "color": "#003594",
    "team_qb": {
     "totals": {
-     "cmp": 300,
-     "att": 454,
-     "pass_yds": 3138,
-     "pass_td": 20,
+     "cmp": 324,
+     "att": 482,
+     "pass_yds": 3318,
+     "pass_td": 22,
      "int": 13,
-     "rush_att": 23,
-     "rush_yds": 34,
+     "rush_att": 25,
+     "rush_yds": 32,
      "rush_td": 0,
-     "rating": 88.7
+     "rating": 90.8
     },
     "players": [
      {
       "name": "Matthew Stafford",
       "pos": "QB",
-      "games": 13,
-      "cmp": 298,
-      "att": 451,
-      "pass_yds": 3125,
-      "pass_td": 20,
+      "games": 14,
+      "cmp": 322,
+      "att": 479,
+      "pass_yds": 3305,
+      "pass_td": 22,
       "int": 13,
-      "rush_att": 22,
-      "rush_yds": 25,
+      "rush_att": 24,
+      "rush_yds": 23,
       "rush_td": 0,
-      "rating": 88.8
+      "rating": 90.9
      },
      {
       "name": "Stetson Bennett",
@@ -5832,15 +6206,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 255,
-     "att": 411,
-     "pass_yds": 2720,
+     "cmp": 270,
+     "att": 436,
+     "pass_yds": 2901,
      "pass_td": 14,
      "int": 13,
-     "rush_att": 54,
-     "rush_yds": 277,
-     "rush_td": 2,
-     "rating": 79.5
+     "rush_att": 61,
+     "rush_yds": 325,
+     "rush_td": 5,
+     "rating": 79.7
     },
     "games": [
      {
@@ -6067,6 +6441,21 @@
       "rush_yds": 28,
       "rush_td": 0,
       "rating": 117.7
+     },
+     {
+      "week": 15,
+      "offense": "DAL",
+      "name": "Dak Prescott",
+      "pos": "QB",
+      "cmp": 15,
+      "att": 25,
+      "pass_yds": 181,
+      "pass_td": 0,
+      "int": 0,
+      "rush_att": 7,
+      "rush_yds": 48,
+      "rush_td": 3,
+      "rating": 82.3
      }
     ]
    }
@@ -6078,30 +6467,30 @@
    "color": "#008E97",
    "team_qb": {
     "totals": {
-     "cmp": 218,
-     "att": 384,
-     "pass_yds": 2482,
-     "pass_td": 10,
+     "cmp": 227,
+     "att": 399,
+     "pass_yds": 2592,
+     "pass_td": 11,
      "int": 9,
-     "rush_att": 48,
-     "rush_yds": 274,
+     "rush_att": 53,
+     "rush_yds": 312,
      "rush_td": 4,
-     "rating": 75.2
+     "rating": 76.4
     },
     "players": [
      {
       "name": "Malik Willis",
       "pos": "QB",
-      "games": 8,
-      "cmp": 121,
-      "att": 208,
-      "pass_yds": 1396,
-      "pass_td": 6,
+      "games": 9,
+      "cmp": 130,
+      "att": 223,
+      "pass_yds": 1506,
+      "pass_td": 7,
       "int": 6,
-      "rush_att": 38,
-      "rush_yds": 232,
+      "rush_att": 43,
+      "rush_yds": 270,
       "rush_td": 3,
-      "rating": 76.1
+      "rating": 78.1
      },
      {
       "name": "Kyle McCord",
@@ -6149,15 +6538,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 258,
-     "att": 365,
-     "pass_yds": 2976,
-     "pass_td": 24,
+     "cmp": 280,
+     "att": 397,
+     "pass_yds": 3202,
+     "pass_td": 26,
      "int": 10,
-     "rush_att": 52,
-     "rush_yds": 84,
-     "rush_td": 2,
-     "rating": 105.5
+     "rush_att": 61,
+     "rush_yds": 131,
+     "rush_td": 3,
+     "rating": 105.8
     },
     "games": [
      {
@@ -6429,6 +6818,36 @@
       "rush_yds": 20,
       "rush_td": 0,
       "rating": 92.4
+     },
+     {
+      "week": 15,
+      "offense": "GB",
+      "name": "Jordan Love",
+      "pos": "QB",
+      "cmp": 21,
+      "att": 31,
+      "pass_yds": 215,
+      "pass_td": 2,
+      "int": 0,
+      "rush_att": 6,
+      "rush_yds": 47,
+      "rush_td": 1,
+      "rating": 108.9
+     },
+     {
+      "week": 15,
+      "offense": "GB",
+      "name": "Tyrod Taylor",
+      "pos": "QB",
+      "cmp": 1,
+      "att": 1,
+      "pass_yds": 11,
+      "pass_td": 0,
+      "int": 0,
+      "rush_att": 3,
+      "rush_yds": 0,
+      "rush_td": 0,
+      "rating": 112.5
      }
     ]
    }
@@ -6440,30 +6859,30 @@
    "color": "#4F2683",
    "team_qb": {
     "totals": {
-     "cmp": 258,
-     "att": 408,
-     "pass_yds": 2742,
-     "pass_td": 13,
-     "int": 11,
-     "rush_att": 55,
-     "rush_yds": 184,
+     "cmp": 293,
+     "att": 452,
+     "pass_yds": 3004,
+     "pass_td": 16,
+     "int": 13,
+     "rush_att": 56,
+     "rush_yds": 187,
      "rush_td": 0,
-     "rating": 82.2
+     "rating": 83.6
     },
     "players": [
      {
       "name": "Kirk Cousins",
       "pos": "QB",
-      "games": 5,
-      "cmp": 118,
-      "att": 178,
-      "pass_yds": 1276,
-      "pass_td": 5,
-      "int": 6,
-      "rush_att": 17,
-      "rush_yds": 12,
+      "games": 6,
+      "cmp": 153,
+      "att": 222,
+      "pass_yds": 1538,
+      "pass_td": 8,
+      "int": 8,
+      "rush_att": 18,
+      "rush_yds": 15,
       "rush_td": 0,
-      "rating": 82.5
+      "rating": 85.4
      },
      {
       "name": "Kyler Murray",
@@ -6511,15 +6930,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 228,
-     "att": 382,
-     "pass_yds": 2571,
+     "cmp": 247,
+     "att": 408,
+     "pass_yds": 2738,
      "pass_td": 11,
      "int": 15,
-     "rush_att": 40,
-     "rush_yds": 113,
+     "rush_att": 41,
+     "rush_yds": 112,
      "rush_td": 1,
-     "rating": 73.1
+     "rating": 74.2
     },
     "games": [
      {
@@ -6791,6 +7210,21 @@
       "rush_yds": 3,
       "rush_td": 0,
       "rating": 37.8
+     },
+     {
+      "week": 15,
+      "offense": "DET",
+      "name": "Jared Goff",
+      "pos": "QB",
+      "cmp": 19,
+      "att": 26,
+      "pass_yds": 167,
+      "pass_td": 0,
+      "int": 0,
+      "rush_att": 1,
+      "rush_yds": -1,
+      "rush_td": 0,
+      "rating": 89.7
      }
     ]
    }
@@ -6802,15 +7236,15 @@
    "color": "#002244",
    "team_qb": {
     "totals": {
-     "cmp": 250,
-     "att": 389,
-     "pass_yds": 3094,
-     "pass_td": 23,
+     "cmp": 273,
+     "att": 425,
+     "pass_yds": 3349,
+     "pass_td": 25,
      "int": 15,
-     "rush_att": 67,
-     "rush_yds": 294,
+     "rush_att": 69,
+     "rush_yds": 296,
      "rush_td": 3,
-     "rating": 92.4
+     "rating": 93.3
     },
     "players": [
      {
@@ -6830,16 +7264,16 @@
      {
       "name": "Tommy DeVito",
       "pos": "QB",
-      "games": 6,
-      "cmp": 68,
-      "att": 112,
-      "pass_yds": 748,
-      "pass_td": 5,
+      "games": 7,
+      "cmp": 91,
+      "att": 148,
+      "pass_yds": 1003,
+      "pass_td": 7,
       "int": 4,
-      "rush_att": 16,
-      "rush_yds": 67,
+      "rush_att": 18,
+      "rush_yds": 69,
       "rush_td": 0,
-      "rating": 80.5
+      "rating": 86.1
      },
      {
       "name": "Efton Chism III",
@@ -6873,15 +7307,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 271,
-     "att": 421,
-     "pass_yds": 3229,
+     "cmp": 284,
+     "att": 448,
+     "pass_yds": 3338,
      "pass_td": 19,
      "int": 11,
-     "rush_att": 42,
-     "rush_yds": 180,
+     "rush_att": 45,
+     "rush_yds": 201,
      "rush_td": 2,
-     "rating": 91.8
+     "rating": 89.9
     },
     "games": [
      {
@@ -7138,6 +7572,21 @@
       "rush_yds": -1,
       "rush_td": 0,
       "rating": 62.0
+     },
+     {
+      "week": 15,
+      "offense": "KC",
+      "name": "Patrick Mahomes",
+      "pos": "QB",
+      "cmp": 13,
+      "att": 27,
+      "pass_yds": 109,
+      "pass_td": 0,
+      "int": 0,
+      "rush_att": 3,
+      "rush_yds": 21,
+      "rush_td": 0,
+      "rating": 59.0
      }
     ]
    }
@@ -7149,15 +7598,15 @@
    "color": "#D3BC8D",
    "team_qb": {
     "totals": {
-     "cmp": 310,
-     "att": 484,
-     "pass_yds": 3074,
-     "pass_td": 21,
-     "int": 12,
-     "rush_att": 55,
-     "rush_yds": 281,
+     "cmp": 334,
+     "att": 519,
+     "pass_yds": 3315,
+     "pass_td": 22,
+     "int": 13,
+     "rush_att": 59,
+     "rush_yds": 295,
      "rush_td": 4,
-     "rating": 86.1
+     "rating": 86.0
     },
     "players": [
      {
@@ -7177,16 +7626,16 @@
      {
       "name": "Spencer Rattler",
       "pos": "QB",
-      "games": 3,
-      "cmp": 36,
-      "att": 60,
-      "pass_yds": 441,
-      "pass_td": 4,
-      "int": 3,
-      "rush_att": 8,
-      "rush_yds": 43,
+      "games": 4,
+      "cmp": 60,
+      "att": 95,
+      "pass_yds": 682,
+      "pass_td": 5,
+      "int": 4,
+      "rush_att": 12,
+      "rush_yds": 57,
       "rush_td": 2,
-      "rating": 84.1
+      "rating": 84.6
      },
      {
       "name": "Jordyn Tyson",
@@ -7206,15 +7655,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 256,
-     "att": 394,
-     "pass_yds": 3223,
+     "cmp": 273,
+     "att": 428,
+     "pass_yds": 3390,
      "pass_td": 23,
-     "int": 6,
-     "rush_att": 55,
-     "rush_yds": 196,
+     "int": 8,
+     "rush_att": 59,
+     "rush_yds": 228,
      "rush_td": 1,
-     "rating": 103.4
+     "rating": 98.4
     },
     "games": [
      {
@@ -7426,6 +7875,21 @@
       "rush_yds": -3,
       "rush_td": 0,
       "rating": 148.9
+     },
+     {
+      "week": 15,
+      "offense": "TB",
+      "name": "Baker Mayfield",
+      "pos": "QB",
+      "cmp": 17,
+      "att": 34,
+      "pass_yds": 167,
+      "pass_td": 0,
+      "int": 2,
+      "rush_att": 4,
+      "rush_yds": 32,
+      "rush_td": 0,
+      "rating": 39.7
      }
     ]
    }
@@ -7437,42 +7901,42 @@
    "color": "#0B2265",
    "team_qb": {
     "totals": {
-     "cmp": 255,
-     "att": 430,
-     "pass_yds": 3038,
-     "pass_td": 18,
+     "cmp": 266,
+     "att": 448,
+     "pass_yds": 3171,
+     "pass_td": 19,
      "int": 12,
-     "rush_att": 68,
-     "rush_yds": 284,
+     "rush_att": 76,
+     "rush_yds": 278,
      "rush_td": 4,
-     "rating": 83.3
+     "rating": 84.0
     },
     "players": [
      {
       "name": "J.J. McCarthy",
       "pos": "QB",
-      "games": 9,
-      "cmp": 133,
-      "att": 228,
-      "pass_yds": 1760,
-      "pass_td": 7,
+      "games": 10,
+      "cmp": 144,
+      "att": 246,
+      "pass_yds": 1893,
+      "pass_td": 8,
       "int": 6,
-      "rush_att": 29,
-      "rush_yds": 157,
+      "rush_att": 36,
+      "rush_yds": 149,
       "rush_td": 0,
-      "rating": 82.1
+      "rating": 83.6
      },
      {
       "name": "Jameis Winston",
       "pos": "QB",
-      "games": 12,
+      "games": 13,
       "cmp": 96,
       "att": 168,
       "pass_yds": 1028,
       "pass_td": 8,
       "int": 6,
-      "rush_att": 28,
-      "rush_yds": 73,
+      "rush_att": 29,
+      "rush_yds": 75,
       "rush_td": 4,
       "rating": 76.2
      },
@@ -7494,15 +7958,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 257,
-     "att": 411,
-     "pass_yds": 2804,
+     "cmp": 272,
+     "att": 436,
+     "pass_yds": 3012,
      "pass_td": 27,
-     "int": 11,
-     "rush_att": 68,
-     "rush_yds": 334,
+     "int": 13,
+     "rush_att": 76,
+     "rush_yds": 356,
      "rush_td": 4,
-     "rating": 93.4
+     "rating": 91.1
     },
     "games": [
      {
@@ -7714,6 +8178,21 @@
       "rush_yds": 0,
       "rush_td": 0,
       "rating": 39.6
+     },
+     {
+      "week": 15,
+      "offense": "CLE",
+      "name": "Shedeur Sanders",
+      "pos": "QB",
+      "cmp": 15,
+      "att": 25,
+      "pass_yds": 208,
+      "pass_td": 0,
+      "int": 2,
+      "rush_att": 8,
+      "rush_yds": 22,
+      "rush_td": 0,
+      "rating": 53.4
      }
     ]
    }
@@ -7725,58 +8204,58 @@
    "color": "#125740",
    "team_qb": {
     "totals": {
-     "cmp": 258,
-     "att": 394,
-     "pass_yds": 2953,
-     "pass_td": 17,
-     "int": 4,
-     "rush_att": 33,
-     "rush_yds": 108,
+     "cmp": 278,
+     "att": 419,
+     "pass_yds": 3256,
+     "pass_td": 20,
+     "int": 5,
+     "rush_att": 35,
+     "rush_yds": 107,
      "rush_td": 0,
-     "rating": 98.0
+     "rating": 100.7
     },
     "players": [
      {
       "name": "Geno Smith",
       "pos": "QB",
-      "games": 13,
-      "cmp": 247,
-      "att": 374,
-      "pass_yds": 2816,
-      "pass_td": 17,
-      "int": 3,
-      "rush_att": 30,
-      "rush_yds": 82,
+      "games": 14,
+      "cmp": 265,
+      "att": 397,
+      "pass_yds": 3077,
+      "pass_td": 19,
+      "int": 4,
+      "rush_att": 32,
+      "rush_yds": 81,
       "rush_td": 0,
-      "rating": 100.3
+      "rating": 101.8
      },
      {
       "name": "Cade Klubnik",
       "pos": "QB",
-      "games": 1,
-      "cmp": 11,
-      "att": 20,
-      "pass_yds": 137,
-      "pass_td": 0,
+      "games": 2,
+      "cmp": 13,
+      "att": 22,
+      "pass_yds": 179,
+      "pass_td": 1,
       "int": 1,
       "rush_att": 3,
       "rush_yds": 26,
       "rush_td": 0,
-      "rating": 55.6
+      "rating": 81.4
      }
     ]
    },
    "anti_qb": {
     "totals": {
-     "cmp": 251,
-     "att": 389,
-     "pass_yds": 2768,
-     "pass_td": 21,
-     "int": 5,
-     "rush_att": 60,
-     "rush_yds": 191,
+     "cmp": 272,
+     "att": 429,
+     "pass_yds": 3059,
+     "pass_td": 23,
+     "int": 7,
+     "rush_att": 63,
+     "rush_yds": 196,
      "rush_td": 5,
-     "rating": 98.1
+     "rating": 95.7
     },
     "games": [
      {
@@ -8003,6 +8482,51 @@
       "rush_yds": 6,
       "rush_td": 0,
       "rating": 89.2
+     },
+     {
+      "week": 15,
+      "offense": "ARI",
+      "name": "Carson Beck",
+      "pos": "QB",
+      "cmp": 13,
+      "att": 22,
+      "pass_yds": 151,
+      "pass_td": 2,
+      "int": 1,
+      "rush_att": 1,
+      "rush_yds": 5,
+      "rush_td": 0,
+      "rating": 91.3
+     },
+     {
+      "week": 15,
+      "offense": "ARI",
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "cmp": 7,
+      "att": 17,
+      "pass_yds": 117,
+      "pass_td": 0,
+      "int": 1,
+      "rush_att": 2,
+      "rush_yds": 0,
+      "rush_td": 0,
+      "rating": 40.6
+     },
+     {
+      "week": 15,
+      "offense": "ARI",
+      "name": "Blake Gillikin",
+      "pos": "P",
+      "cmp": 1,
+      "att": 1,
+      "pass_yds": 23,
+      "pass_td": 0,
+      "int": 0,
+      "rush_att": 0,
+      "rush_yds": 0,
+      "rush_td": 0,
+      "rating": 118.8
      }
     ]
    }
@@ -8014,17 +8538,31 @@
    "color": "#004C54",
    "team_qb": {
     "totals": {
-     "cmp": 243,
-     "att": 409,
-     "pass_yds": 2483,
-     "pass_td": 15,
-     "int": 10,
-     "rush_att": 53,
-     "rush_yds": 227,
-     "rush_td": 2,
-     "rating": 78.9
+     "cmp": 261,
+     "att": 439,
+     "pass_yds": 2737,
+     "pass_td": 16,
+     "int": 11,
+     "rush_att": 58,
+     "rush_yds": 281,
+     "rush_td": 3,
+     "rating": 79.3
     },
     "players": [
+     {
+      "name": "Joe Milton III",
+      "pos": "QB",
+      "games": 6,
+      "cmp": 91,
+      "att": 156,
+      "pass_yds": 1100,
+      "pass_td": 6,
+      "int": 4,
+      "rush_att": 27,
+      "rush_yds": 128,
+      "rush_td": 2,
+      "rating": 82.2
+     },
      {
       "name": "Jalen Hurts",
       "pos": "QB",
@@ -8040,32 +8578,18 @@
       "rating": 84.7
      },
      {
-      "name": "Joe Milton III",
-      "pos": "QB",
-      "games": 5,
-      "cmp": 75,
-      "att": 132,
-      "pass_yds": 865,
-      "pass_td": 5,
-      "int": 4,
-      "rush_att": 24,
-      "rush_yds": 94,
-      "rush_td": 1,
-      "rating": 76.7
-     },
-     {
       "name": "Tanner McKee",
       "pos": "QB",
-      "games": 4,
-      "cmp": 79,
-      "att": 122,
-      "pass_yds": 685,
+      "games": 5,
+      "cmp": 81,
+      "att": 128,
+      "pass_yds": 704,
       "pass_td": 2,
-      "int": 2,
-      "rush_att": 6,
-      "rush_yds": 26,
+      "int": 3,
+      "rush_att": 8,
+      "rush_yds": 46,
       "rush_td": 0,
-      "rating": 78.1
+      "rating": 73.2
      },
      {
       "name": "Andy Dalton",
@@ -8085,15 +8609,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 266,
-     "att": 427,
-     "pass_yds": 3193,
-     "pass_td": 22,
+     "cmp": 287,
+     "att": 455,
+     "pass_yds": 3414,
+     "pass_td": 24,
      "int": 5,
-     "rush_att": 51,
-     "rush_yds": 268,
+     "rush_att": 52,
+     "rush_yds": 267,
      "rush_td": 4,
-     "rating": 97.4
+     "rating": 98.9
     },
     "games": [
      {
@@ -8320,6 +8844,21 @@
       "rush_yds": 61,
       "rush_td": 0,
       "rating": 113.6
+     },
+     {
+      "week": 15,
+      "offense": "SEA",
+      "name": "Sam Darnold",
+      "pos": "QB",
+      "cmp": 21,
+      "att": 28,
+      "pass_yds": 221,
+      "pass_td": 2,
+      "int": 0,
+      "rush_att": 1,
+      "rush_yds": -1,
+      "rush_td": 0,
+      "rating": 121.3
      }
     ]
    }
@@ -8331,15 +8870,15 @@
    "color": "#FFB612",
    "team_qb": {
     "totals": {
-     "cmp": 269,
-     "att": 440,
-     "pass_yds": 2902,
+     "cmp": 295,
+     "att": 483,
+     "pass_yds": 3111,
      "pass_td": 18,
      "int": 8,
-     "rush_att": 30,
-     "rush_yds": 69,
-     "rush_td": 0,
-     "rating": 86.6
+     "rush_att": 36,
+     "rush_yds": 88,
+     "rush_td": 1,
+     "rating": 85.3
     },
     "players": [
      {
@@ -8359,16 +8898,16 @@
      {
       "name": "Mason Rudolph",
       "pos": "QB",
-      "games": 6,
-      "cmp": 49,
-      "att": 78,
-      "pass_yds": 661,
+      "games": 7,
+      "cmp": 75,
+      "att": 121,
+      "pass_yds": 870,
       "pass_td": 2,
       "int": 2,
-      "rush_att": 11,
-      "rush_yds": 18,
-      "rush_td": 0,
-      "rating": 87.6
+      "rush_att": 17,
+      "rush_yds": 37,
+      "rush_td": 1,
+      "rating": 82.3
      },
      {
       "name": "Cameron Johnston",
@@ -8388,15 +8927,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 293,
-     "att": 452,
-     "pass_yds": 3068,
+     "cmp": 316,
+     "att": 489,
+     "pass_yds": 3249,
      "pass_td": 13,
-     "int": 11,
-     "rush_att": 42,
-     "rush_yds": 131,
+     "int": 12,
+     "rush_att": 47,
+     "rush_yds": 132,
      "rush_td": 0,
-     "rating": 83.8
+     "rating": 82.3
     },
     "games": [
      {
@@ -8608,6 +9147,21 @@
       "rush_yds": 2,
       "rush_td": 0,
       "rating": 75.7
+     },
+     {
+      "week": 15,
+      "offense": "BAL",
+      "name": "Jacoby Brissett",
+      "pos": "QB",
+      "cmp": 23,
+      "att": 37,
+      "pass_yds": 181,
+      "pass_td": 0,
+      "int": 1,
+      "rush_att": 5,
+      "rush_yds": 1,
+      "rush_td": 0,
+      "rating": 63.0
      }
     ]
    }
@@ -8619,42 +9173,42 @@
    "color": "#AA0000",
    "team_qb": {
     "totals": {
-     "cmp": 270,
-     "att": 388,
-     "pass_yds": 3379,
-     "pass_td": 31,
-     "int": 6,
-     "rush_att": 68,
-     "rush_yds": 272,
+     "cmp": 294,
+     "att": 421,
+     "pass_yds": 3706,
+     "pass_td": 34,
+     "int": 7,
+     "rush_att": 72,
+     "rush_yds": 285,
      "rush_td": 2,
-     "rating": 116.5
+     "rating": 116.9
     },
     "players": [
      {
       "name": "Brock Purdy",
       "pos": "QB",
-      "games": 12,
-      "cmp": 251,
-      "att": 352,
-      "pass_yds": 3149,
-      "pass_td": 29,
-      "int": 5,
-      "rush_att": 54,
-      "rush_yds": 260,
+      "games": 13,
+      "cmp": 275,
+      "att": 385,
+      "pass_yds": 3476,
+      "pass_td": 32,
+      "int": 6,
+      "rush_att": 56,
+      "rush_yds": 275,
       "rush_td": 2,
-      "rating": 120.3
+      "rating": 120.4
      },
      {
       "name": "Mac Jones",
       "pos": "QB",
-      "games": 4,
+      "games": 5,
       "cmp": 19,
       "att": 36,
       "pass_yds": 230,
       "pass_td": 2,
       "int": 1,
-      "rush_att": 14,
-      "rush_yds": 12,
+      "rush_att": 16,
+      "rush_yds": 10,
       "rush_td": 0,
       "rating": 79.6
      }
@@ -8662,15 +9216,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 305,
-     "att": 470,
-     "pass_yds": 3075,
-     "pass_td": 20,
+     "cmp": 334,
+     "att": 515,
+     "pass_yds": 3366,
+     "pass_td": 22,
      "int": 14,
-     "rush_att": 35,
-     "rush_yds": 79,
+     "rush_att": 38,
+     "rush_yds": 87,
      "rush_td": 3,
-     "rating": 85.2
+     "rating": 86.3
     },
     "games": [
      {
@@ -8927,6 +9481,21 @@
       "rush_yds": -4,
       "rush_td": 0,
       "rating": 55.5
+     },
+     {
+      "week": 15,
+      "offense": "LAC",
+      "name": "Justin Herbert",
+      "pos": "QB",
+      "cmp": 29,
+      "att": 45,
+      "pass_yds": 291,
+      "pass_td": 2,
+      "int": 0,
+      "rush_att": 3,
+      "rush_yds": 8,
+      "rush_td": 0,
+      "rating": 97.5
      }
     ]
    }
@@ -8938,30 +9507,30 @@
    "color": "#002244",
    "team_qb": {
     "totals": {
-     "cmp": 239,
-     "att": 366,
-     "pass_yds": 2911,
-     "pass_td": 24,
+     "cmp": 260,
+     "att": 394,
+     "pass_yds": 3132,
+     "pass_td": 26,
      "int": 11,
-     "rush_att": 27,
-     "rush_yds": 155,
+     "rush_att": 28,
+     "rush_yds": 154,
      "rush_td": 0,
-     "rating": 99.0
+     "rating": 100.6
     },
     "players": [
      {
       "name": "Sam Darnold",
       "pos": "QB",
-      "games": 10,
-      "cmp": 170,
-      "att": 270,
-      "pass_yds": 2060,
-      "pass_td": 17,
+      "games": 11,
+      "cmp": 191,
+      "att": 298,
+      "pass_yds": 2281,
+      "pass_td": 19,
       "int": 11,
-      "rush_att": 14,
-      "rush_yds": 106,
+      "rush_att": 15,
+      "rush_yds": 105,
       "rush_td": 0,
-      "rating": 90.4
+      "rating": 93.3
      },
      {
       "name": "Drew Lock",
@@ -9009,15 +9578,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 248,
-     "att": 399,
-     "pass_yds": 2266,
-     "pass_td": 13,
-     "int": 13,
-     "rush_att": 52,
-     "rush_yds": 229,
-     "rush_td": 1,
-     "rating": 74.8
+     "cmp": 266,
+     "att": 429,
+     "pass_yds": 2520,
+     "pass_td": 14,
+     "int": 14,
+     "rush_att": 57,
+     "rush_yds": 283,
+     "rush_td": 2,
+     "rating": 75.5
     },
     "games": [
      {
@@ -9259,6 +9828,36 @@
       "rush_yds": 1,
       "rush_td": 0,
       "rating": 0.0
+     },
+     {
+      "week": 15,
+      "offense": "PHI",
+      "name": "Joe Milton III",
+      "pos": "QB",
+      "cmp": 16,
+      "att": 24,
+      "pass_yds": 235,
+      "pass_td": 1,
+      "int": 0,
+      "rush_att": 3,
+      "rush_yds": 34,
+      "rush_td": 1,
+      "rating": 112.3
+     },
+     {
+      "week": 15,
+      "offense": "PHI",
+      "name": "Tanner McKee",
+      "pos": "QB",
+      "cmp": 2,
+      "att": 6,
+      "pass_yds": 19,
+      "pass_td": 0,
+      "int": 1,
+      "rush_att": 2,
+      "rush_yds": 20,
+      "rush_td": 0,
+      "rating": 3.5
      }
     ]
    }
@@ -9270,30 +9869,30 @@
    "color": "#D50A0A",
    "team_qb": {
     "totals": {
-     "cmp": 251,
-     "att": 394,
-     "pass_yds": 2473,
+     "cmp": 268,
+     "att": 428,
+     "pass_yds": 2640,
      "pass_td": 14,
-     "int": 12,
-     "rush_att": 54,
-     "rush_yds": 279,
+     "int": 14,
+     "rush_att": 58,
+     "rush_yds": 311,
      "rush_td": 2,
-     "rating": 80.5
+     "rating": 77.2
     },
     "players": [
      {
       "name": "Baker Mayfield",
       "pos": "QB",
-      "games": 10,
-      "cmp": 191,
-      "att": 295,
-      "pass_yds": 1972,
+      "games": 11,
+      "cmp": 208,
+      "att": 329,
+      "pass_yds": 2139,
       "pass_td": 11,
-      "int": 7,
-      "rush_att": 32,
-      "rush_yds": 156,
+      "int": 9,
+      "rush_att": 36,
+      "rush_yds": 188,
       "rush_td": 2,
-      "rating": 86.4
+      "rating": 81.6
      },
      {
       "name": "Jalon Daniels",
@@ -9327,15 +9926,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 268,
-     "att": 421,
-     "pass_yds": 3115,
-     "pass_td": 19,
-     "int": 19,
-     "rush_att": 41,
-     "rush_yds": 121,
+     "cmp": 292,
+     "att": 456,
+     "pass_yds": 3356,
+     "pass_td": 20,
+     "int": 20,
+     "rush_att": 45,
+     "rush_yds": 135,
      "rush_td": 0,
-     "rating": 82.2
+     "rating": 82.5
     },
     "games": [
      {
@@ -9562,6 +10161,21 @@
       "rush_yds": 0,
       "rush_td": 0,
       "rating": 39.6
+     },
+     {
+      "week": 15,
+      "offense": "NO",
+      "name": "Spencer Rattler",
+      "pos": "QB",
+      "cmp": 24,
+      "att": 35,
+      "pass_yds": 241,
+      "pass_td": 1,
+      "int": 1,
+      "rush_att": 4,
+      "rush_yds": 14,
+      "rush_td": 0,
+      "rating": 85.5
      }
     ]
    }
@@ -9573,44 +10187,44 @@
    "color": "#4B92DB",
    "team_qb": {
     "totals": {
-     "cmp": 279,
-     "att": 418,
-     "pass_yds": 2756,
-     "pass_td": 15,
+     "cmp": 304,
+     "att": 455,
+     "pass_yds": 3005,
+     "pass_td": 17,
      "int": 6,
-     "rush_att": 49,
-     "rush_yds": 237,
+     "rush_att": 53,
+     "rush_yds": 245,
      "rush_td": 5,
-     "rating": 91.2
+     "rating": 92.2
     },
     "players": [
      {
       "name": "Cam Ward",
       "pos": "QB",
-      "games": 13,
-      "cmp": 279,
-      "att": 418,
-      "pass_yds": 2756,
-      "pass_td": 15,
+      "games": 14,
+      "cmp": 304,
+      "att": 455,
+      "pass_yds": 3005,
+      "pass_td": 17,
       "int": 6,
-      "rush_att": 49,
-      "rush_yds": 237,
+      "rush_att": 53,
+      "rush_yds": 245,
       "rush_td": 5,
-      "rating": 91.2
+      "rating": 92.2
      }
     ]
    },
    "anti_qb": {
     "totals": {
-     "cmp": 310,
-     "att": 433,
-     "pass_yds": 3653,
+     "cmp": 328,
+     "att": 465,
+     "pass_yds": 3798,
      "pass_td": 20,
      "int": 9,
-     "rush_att": 56,
-     "rush_yds": 241,
-     "rush_td": 7,
-     "rating": 103.6
+     "rush_att": 64,
+     "rush_yds": 287,
+     "rush_td": 8,
+     "rating": 101.2
     },
     "games": [
      {
@@ -9852,6 +10466,21 @@
       "rush_yds": 0,
       "rush_td": 0,
       "rating": 108.3
+     },
+     {
+      "week": 15,
+      "offense": "IND",
+      "name": "Anthony Richardson",
+      "pos": "QB",
+      "cmp": 18,
+      "att": 32,
+      "pass_yds": 145,
+      "pass_td": 0,
+      "int": 0,
+      "rush_att": 8,
+      "rush_yds": 46,
+      "rush_td": 1,
+      "rating": 67.8
      }
     ]
    }
@@ -9863,44 +10492,44 @@
    "color": "#5A1414",
    "team_qb": {
     "totals": {
-     "cmp": 257,
-     "att": 409,
-     "pass_yds": 2793,
-     "pass_td": 16,
-     "int": 4,
-     "rush_att": 81,
-     "rush_yds": 562,
+     "cmp": 273,
+     "att": 433,
+     "pass_yds": 3008,
+     "pass_td": 18,
+     "int": 6,
+     "rush_att": 87,
+     "rush_yds": 583,
      "rush_td": 3,
-     "rating": 91.9
+     "rating": 91.7
     },
     "players": [
      {
       "name": "Jayden Daniels",
       "pos": "QB",
-      "games": 11,
-      "cmp": 194,
-      "att": 299,
-      "pass_yds": 2027,
-      "pass_td": 11,
-      "int": 3,
-      "rush_att": 63,
-      "rush_yds": 441,
+      "games": 12,
+      "cmp": 209,
+      "att": 321,
+      "pass_yds": 2219,
+      "pass_td": 13,
+      "int": 5,
+      "rush_att": 69,
+      "rush_yds": 462,
       "rush_td": 2,
-      "rating": 92.5
+      "rating": 92.2
      },
      {
       "name": "Marcus Mariota",
       "pos": "QB",
-      "games": 5,
-      "cmp": 47,
-      "att": 75,
-      "pass_yds": 580,
+      "games": 6,
+      "cmp": 48,
+      "att": 77,
+      "pass_yds": 603,
       "pass_td": 4,
       "int": 0,
       "rush_att": 15,
       "rush_yds": 105,
       "rush_td": 1,
-      "rating": 104.3
+      "rating": 104.0
      },
      {
       "name": "Athan Kaliakmanis",
@@ -9948,15 +10577,15 @@
    },
    "anti_qb": {
     "totals": {
-     "cmp": 312,
-     "att": 475,
-     "pass_yds": 3354,
-     "pass_td": 24,
-     "int": 11,
-     "rush_att": 54,
-     "rush_yds": 225,
+     "cmp": 336,
+     "att": 512,
+     "pass_yds": 3663,
+     "pass_td": 27,
+     "int": 12,
+     "rush_att": 56,
+     "rush_yds": 224,
      "rush_td": 2,
-     "rating": 93.4
+     "rating": 94.4
     },
     "games": [
      {
@@ -10228,6 +10857,21 @@
       "rush_yds": 0,
       "rush_td": 0,
       "rating": 108.3
+     },
+     {
+      "week": 15,
+      "offense": "ATL",
+      "name": "Andy Dalton",
+      "pos": "QB",
+      "cmp": 24,
+      "att": 37,
+      "pass_yds": 309,
+      "pass_td": 3,
+      "int": 1,
+      "rush_att": 2,
+      "rush_yds": -1,
+      "rush_td": 0,
+      "rating": 106.7
      }
     ]
    }
